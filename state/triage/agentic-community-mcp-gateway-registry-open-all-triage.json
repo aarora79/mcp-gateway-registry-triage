@@ -5,20 +5,20 @@
     "limit": null,
     "since": null
   },
-  "triaged_at": "2026-12-22T18:29:20Z",
+  "triaged_at": "2026-12-23T18:23:53Z",
   "model": "jev-1.13.0",
   "questions_asked": 12,
   "tier_counts": {
-    "high": 14,
+    "high": 15,
     "low": 2,
-    "medium": 11,
+    "medium": 12,
     "trivial": 0
   },
   "route_counts": {
     "ai-review-is-enough": 0,
     "green-is-enough": 0,
-    "human-plus-author": 12,
-    "human-required": 15,
+    "human-plus-author": 13,
+    "human-required": 16,
     "tests-are-enough": 0
   },
   "state_counts": {
@@ -26,7 +26,7 @@
     "ci-pending": 0,
     "draft": 1,
     "pending-author-rework": 5,
-    "reviewable": 27
+    "reviewable": 29
   },
   "start_here": [
     {
@@ -44,11 +44,11 @@
       "changed_files": 2
     },
     {
-      "number": 2196,
-      "title": "fix(nginx): report invalid_token when a presented bearer token is rejected",
-      "url": "https://github.com/agentic-community/mcp-gateway-registry/pull/2196",
+      "number": 2230,
+      "title": "fix(cli): keep allowed_groups and camelCase keys in agent-register",
+      "url": "https://github.com/agentic-community/mcp-gateway-registry/pull/2230",
       "route": "human-required",
-      "changed_files": 3
+      "changed_files": 2
     }
   ],
   "awaiting_reviewer": {},
@@ -188,7 +188,7 @@
       }
     }
   ],
-  "cost_usd": 0.00901429,
+  "cost_usd": 0.00952938,
   "pull_requests": [
     {
       "number": 610,
@@ -198,7 +198,7 @@
       "changed_files": 19,
       "additions": 533,
       "deletions": 74,
-      "review_load": 0.8312,
+      "review_load": 0.8265,
       "consequence": 0.99,
       "consequence_from": "infra surface",
       "route": "human-plus-author",
@@ -217,7 +217,7 @@
         "input_tokens": 8716,
         "output_tokens": 302
       },
-      "latency_ms": 142,
+      "latency_ms": 70,
       "questions": {
         "blast_radius": {
           "label": "blast radius",
@@ -251,15 +251,15 @@
           "inverted": false,
           "returned": {
             "type": "noul",
-            "noul": 0.65,
+            "noul": 0.63,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.65,
-          "adds_to_load": 0.0715
+          "credit": 0.63,
+          "adds_to_load": 0.0693
         },
         "change_kind": {
           "label": "change kind",
@@ -271,14 +271,14 @@
             "noul": 0,
             "choice": "feature",
             "score": 0,
-            "confidence": 0.95,
+            "confidence": 0.96,
             "legend": null,
             "probabilities": {
               "bugfix": 0,
-              "config": 0.04,
+              "config": 0.03,
               "dependency": 0,
               "docs": 0,
-              "feature": 0.96,
+              "feature": 0.97,
               "refactor": 0,
               "tests": 0
             }
@@ -312,8 +312,8 @@
             "type": "score",
             "noul": 0,
             "choice": "",
-            "score": 1.33,
-            "confidence": 0.49,
+            "score": 1.31,
+            "confidence": 0.52,
             "legend": {
               "0": "Empty, or says nothing about what changed",
               "1": "Names what changed",
@@ -321,12 +321,12 @@
             },
             "probabilities": {
               "0": 0,
-              "1": 0.66,
-              "2": 0.34
+              "1": 0.68,
+              "2": 0.32
             }
           },
-          "credit": 0.335,
-          "adds_to_load": 0.0268
+          "credit": 0.345,
+          "adds_to_load": 0.0276
         },
         "design_decisions": {
           "label": "design decisions",
@@ -394,15 +394,15 @@
           "inverted": true,
           "returned": {
             "type": "noul",
-            "noul": 0.3,
+            "noul": 0.32,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.7,
-          "adds_to_load": 0.084
+          "credit": 0.68,
+          "adds_to_load": 0.0816
         },
         "review_focus": {
           "label": "review focus",
@@ -435,15 +435,15 @@
           "inverted": false,
           "returned": {
             "type": "noul",
-            "noul": 0.62,
+            "noul": 0.61,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.62,
-          "adds_to_load": 0.0558
+          "credit": 0.61,
+          "adds_to_load": 0.0549
         },
         "security_surface": {
           "label": "security surface",
@@ -472,7 +472,7 @@
       "changed_files": 51,
       "additions": 3052,
       "deletions": 626,
-      "review_load": 0.7554,
+      "review_load": 0.7505,
       "consequence": 1,
       "consequence_from": "blast radius",
       "route": "human-plus-author",
@@ -491,7 +491,7 @@
         "input_tokens": 9422,
         "output_tokens": 302
       },
-      "latency_ms": 109,
+      "latency_ms": 73,
       "questions": {
         "blast_radius": {
           "label": "blast radius",
@@ -525,15 +525,15 @@
           "inverted": false,
           "returned": {
             "type": "noul",
-            "noul": 0.78,
+            "noul": 0.75,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.78,
-          "adds_to_load": 0.0858
+          "credit": 0.75,
+          "adds_to_load": 0.0825
         },
         "change_kind": {
           "label": "change kind",
@@ -567,7 +567,7 @@
           "inverted": false,
           "returned": {
             "type": "noul",
-            "noul": 0.1,
+            "noul": 0.11,
             "choice": "",
             "score": 0,
             "confidence": 0,
@@ -586,8 +586,8 @@
             "type": "score",
             "noul": 0,
             "choice": "",
-            "score": 1.69,
-            "confidence": 0.55,
+            "score": 1.73,
+            "confidence": 0.6,
             "legend": {
               "0": "Empty, or says nothing about what changed",
               "1": "Names what changed",
@@ -595,12 +595,12 @@
             },
             "probabilities": {
               "0": 0,
-              "1": 0.3,
-              "2": 0.7
+              "1": 0.27,
+              "2": 0.73
             }
           },
-          "credit": 0.155,
-          "adds_to_load": 0.0124
+          "credit": 0.135,
+          "adds_to_load": 0.0108
         },
         "design_decisions": {
           "label": "design decisions",
@@ -739,14 +739,14 @@
       }
     },
     {
-      "number": 2166,
-      "title": "feat(egress): RFC 8693 token exchange at a generic OIDC provider for obo_exchange",
-      "url": "https://github.com/agentic-community/mcp-gateway-registry/pull/2166",
+      "number": 2160,
+      "title": "feat(auth): generic OIDC provider (AUTH_PROVIDER=oidc)",
+      "url": "https://github.com/agentic-community/mcp-gateway-registry/pull/2160",
       "author": "BenWolstencroft",
-      "changed_files": 55,
-      "additions": 3903,
-      "deletions": 56,
-      "review_load": 0.7141,
+      "changed_files": 49,
+      "additions": 3181,
+      "deletions": 41,
+      "review_load": 0.7078,
       "consequence": 1,
       "consequence_from": "blast radius",
       "route": "human-plus-author",
@@ -755,17 +755,17 @@
       "tier": "high",
       "size_floor": "high",
       "raised_by_size": false,
-      "diff_coverage": 0.4545,
+      "diff_coverage": 0.4898,
       "drivers": [
         "blast radius",
         "security surface",
         "design decisions"
       ],
       "usage": {
-        "input_tokens": 10167,
+        "input_tokens": 9891,
         "output_tokens": 302
       },
-      "latency_ms": 136,
+      "latency_ms": 78,
       "questions": {
         "blast_radius": {
           "label": "blast radius",
@@ -799,15 +799,15 @@
           "inverted": false,
           "returned": {
             "type": "noul",
-            "noul": 0.7,
+            "noul": 0.66,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.7,
-          "adds_to_load": 0.077
+          "credit": 0.66,
+          "adds_to_load": 0.0726
         },
         "change_kind": {
           "label": "change kind",
@@ -841,7 +841,281 @@
           "inverted": false,
           "returned": {
             "type": "noul",
-            "noul": 0.1,
+            "noul": 0.11,
+            "choice": "",
+            "score": 0,
+            "confidence": 0,
+            "legend": null,
+            "probabilities": null
+          },
+          "credit": null,
+          "adds_to_load": null
+        },
+        "description_quality": {
+          "label": "description quality",
+          "type": "score",
+          "weight": 0.08,
+          "inverted": true,
+          "returned": {
+            "type": "score",
+            "noul": 0,
+            "choice": "",
+            "score": 1.49,
+            "confidence": 0.24,
+            "legend": {
+              "0": "Empty, or says nothing about what changed",
+              "1": "Names what changed",
+              "2": "Explains what changed, why, and how the author verified it"
+            },
+            "probabilities": {
+              "0": 0.01,
+              "1": 0.49,
+              "2": 0.5
+            }
+          },
+          "credit": 0.255,
+          "adds_to_load": 0.0204
+        },
+        "design_decisions": {
+          "label": "design decisions",
+          "type": "score",
+          "weight": 0.14,
+          "inverted": false,
+          "returned": {
+            "type": "score",
+            "noul": 0,
+            "choice": "",
+            "score": 2,
+            "confidence": 1,
+            "legend": {
+              "0": "None: the same edit repeated, or a value changed",
+              "1": "Local choices inside one function or file",
+              "2": "New abstractions, interfaces, or control flow"
+            },
+            "probabilities": {
+              "0": 0,
+              "1": 0,
+              "2": 1
+            }
+          },
+          "credit": 1,
+          "adds_to_load": 0.14
+        },
+        "has_tests": {
+          "label": "has tests",
+          "type": "noul",
+          "weight": 0.08,
+          "inverted": true,
+          "returned": {
+            "type": "noul",
+            "noul": 0.96,
+            "choice": "",
+            "score": 0,
+            "confidence": 0,
+            "legend": null,
+            "probabilities": null
+          },
+          "credit": 0.04,
+          "adds_to_load": 0.0032
+        },
+        "infra_surface": {
+          "label": "infra surface",
+          "type": "noul",
+          "weight": 0.08,
+          "inverted": false,
+          "returned": {
+            "type": "noul",
+            "noul": 0.9,
+            "choice": "",
+            "score": 0,
+            "confidence": 0,
+            "legend": null,
+            "probabilities": null
+          },
+          "credit": 0.9,
+          "adds_to_load": 0.072
+        },
+        "mechanical": {
+          "label": "mechanical",
+          "type": "noul",
+          "weight": 0.12,
+          "inverted": true,
+          "returned": {
+            "type": "noul",
+            "noul": 0.48,
+            "choice": "",
+            "score": 0,
+            "confidence": 0,
+            "legend": null,
+            "probabilities": null
+          },
+          "credit": 0.52,
+          "adds_to_load": 0.0624
+        },
+        "review_focus": {
+          "label": "review focus",
+          "type": "choice",
+          "weight": null,
+          "inverted": false,
+          "returned": {
+            "type": "choice",
+            "noul": 0,
+            "choice": "security",
+            "score": 0,
+            "confidence": 0.92,
+            "legend": null,
+            "probabilities": {
+              "compatibility": 0,
+              "correctness": 0.05,
+              "deployment": 0,
+              "readability": 0,
+              "security": 0.93,
+              "tests": 0.02
+            }
+          },
+          "credit": null,
+          "adds_to_load": null
+        },
+        "scope_creep": {
+          "label": "scope creep",
+          "type": "noul",
+          "weight": 0.09,
+          "inverted": false,
+          "returned": {
+            "type": "noul",
+            "noul": 0.43,
+            "choice": "",
+            "score": 0,
+            "confidence": 0,
+            "legend": null,
+            "probabilities": null
+          },
+          "credit": 0.43,
+          "adds_to_load": 0.0387
+        },
+        "security_surface": {
+          "label": "security surface",
+          "type": "noul",
+          "weight": 0.15,
+          "inverted": false,
+          "returned": {
+            "type": "noul",
+            "noul": 0.99,
+            "choice": "",
+            "score": 0,
+            "confidence": 0,
+            "legend": null,
+            "probabilities": null
+          },
+          "credit": 0.99,
+          "adds_to_load": 0.1485
+        }
+      }
+    },
+    {
+      "number": 2166,
+      "title": "feat(egress): RFC 8693 token exchange at a generic OIDC provider for obo_exchange",
+      "url": "https://github.com/agentic-community/mcp-gateway-registry/pull/2166",
+      "author": "BenWolstencroft",
+      "changed_files": 55,
+      "additions": 3903,
+      "deletions": 56,
+      "review_load": 0.7038,
+      "consequence": 1,
+      "consequence_from": "blast radius",
+      "route": "human-plus-author",
+      "route_decided_by": "both",
+      "downgrade": "evidence that blast radius is covered, a test or a reviewer who owns it",
+      "tier": "high",
+      "size_floor": "high",
+      "raised_by_size": false,
+      "diff_coverage": 0.4545,
+      "drivers": [
+        "blast radius",
+        "security surface",
+        "design decisions"
+      ],
+      "usage": {
+        "input_tokens": 10167,
+        "output_tokens": 302
+      },
+      "latency_ms": 75,
+      "questions": {
+        "blast_radius": {
+          "label": "blast radius",
+          "type": "score",
+          "weight": 0.15,
+          "inverted": false,
+          "returned": {
+            "type": "score",
+            "noul": 0,
+            "choice": "",
+            "score": 2,
+            "confidence": 1,
+            "legend": {
+              "0": "Confined to one file, or to documentation",
+              "1": "Confined to one module or feature area",
+              "2": "Reaches shared code paths that many callers depend on"
+            },
+            "probabilities": {
+              "0": 0,
+              "1": 0,
+              "2": 1
+            }
+          },
+          "credit": 1,
+          "adds_to_load": 0.15
+        },
+        "breaking_change": {
+          "label": "breaking change",
+          "type": "noul",
+          "weight": 0.11,
+          "inverted": false,
+          "returned": {
+            "type": "noul",
+            "noul": 0.69,
+            "choice": "",
+            "score": 0,
+            "confidence": 0,
+            "legend": null,
+            "probabilities": null
+          },
+          "credit": 0.69,
+          "adds_to_load": 0.0759
+        },
+        "change_kind": {
+          "label": "change kind",
+          "type": "choice",
+          "weight": null,
+          "inverted": false,
+          "returned": {
+            "type": "choice",
+            "noul": 0,
+            "choice": "feature",
+            "score": 0,
+            "confidence": 1,
+            "legend": null,
+            "probabilities": {
+              "bugfix": 0,
+              "config": 0,
+              "dependency": 0,
+              "docs": 0,
+              "feature": 1,
+              "refactor": 0,
+              "tests": 0
+            }
+          },
+          "credit": null,
+          "adds_to_load": null
+        },
+        "comment_awaits_author": {
+          "label": "comment awaits author",
+          "type": "noul",
+          "weight": null,
+          "inverted": false,
+          "returned": {
+            "type": "noul",
+            "noul": 0.11,
             "choice": "",
             "score": 0,
             "confidence": 0,
@@ -925,15 +1199,15 @@
           "inverted": false,
           "returned": {
             "type": "noul",
-            "noul": 0.92,
+            "noul": 0.91,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.92,
-          "adds_to_load": 0.0736
+          "credit": 0.91,
+          "adds_to_load": 0.0728
         },
         "mechanical": {
           "label": "mechanical",
@@ -942,15 +1216,15 @@
           "inverted": true,
           "returned": {
             "type": "noul",
-            "noul": 0.45,
+            "noul": 0.49,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.55,
-          "adds_to_load": 0.066
+          "credit": 0.51,
+          "adds_to_load": 0.0612
         },
         "review_focus": {
           "label": "review focus",
@@ -962,15 +1236,15 @@
             "noul": 0,
             "choice": "security",
             "score": 0,
-            "confidence": 0.93,
+            "confidence": 0.92,
             "legend": null,
             "probabilities": {
               "compatibility": 0,
               "correctness": 0.04,
               "deployment": 0,
               "readability": 0,
-              "security": 0.94,
-              "tests": 0.02
+              "security": 0.93,
+              "tests": 0.03
             }
           },
           "credit": null,
@@ -983,15 +1257,15 @@
           "inverted": false,
           "returned": {
             "type": "noul",
-            "noul": 0.62,
+            "noul": 0.58,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.62,
-          "adds_to_load": 0.0558
+          "credit": 0.58,
+          "adds_to_load": 0.0522
         },
         "security_surface": {
           "label": "security surface",
@@ -1013,33 +1287,33 @@
       }
     },
     {
-      "number": 2160,
-      "title": "feat(auth): generic OIDC provider (AUTH_PROVIDER=oidc)",
-      "url": "https://github.com/agentic-community/mcp-gateway-registry/pull/2160",
-      "author": "BenWolstencroft",
-      "changed_files": 49,
-      "additions": 3181,
-      "deletions": 41,
-      "review_load": 0.7084,
-      "consequence": 1,
-      "consequence_from": "blast radius",
+      "number": 1169,
+      "title": "feat(auth): Fine grained auth integration with external services",
+      "url": "https://github.com/agentic-community/mcp-gateway-registry/pull/1169",
+      "author": "nathanzilgo",
+      "changed_files": 16,
+      "additions": 2944,
+      "deletions": 0,
+      "review_load": 0.6952,
+      "consequence": 0.99,
+      "consequence_from": "security surface",
       "route": "human-plus-author",
       "route_decided_by": "both",
-      "downgrade": "evidence that blast radius is covered, a test or a reviewer who owns it",
+      "downgrade": "evidence that security surface is covered, a test or a reviewer who owns it",
       "tier": "high",
       "size_floor": "high",
       "raised_by_size": false,
-      "diff_coverage": 0.4898,
+      "diff_coverage": 0.625,
       "drivers": [
-        "blast radius",
         "security surface",
-        "design decisions"
+        "design decisions",
+        "blast radius"
       ],
       "usage": {
-        "input_tokens": 9891,
+        "input_tokens": 7771,
         "output_tokens": 302
       },
-      "latency_ms": 140,
+      "latency_ms": 73,
       "questions": {
         "blast_radius": {
           "label": "blast radius",
@@ -1050,8 +1324,8 @@
             "type": "score",
             "noul": 0,
             "choice": "",
-            "score": 2,
-            "confidence": 1,
+            "score": 1.73,
+            "confidence": 0.6,
             "legend": {
               "0": "Confined to one file, or to documentation",
               "1": "Confined to one module or feature area",
@@ -1059,12 +1333,12 @@
             },
             "probabilities": {
               "0": 0,
-              "1": 0,
-              "2": 1
+              "1": 0.27,
+              "2": 0.73
             }
           },
-          "credit": 1,
-          "adds_to_load": 0.15
+          "credit": 0.865,
+          "adds_to_load": 0.1298
         },
         "breaking_change": {
           "label": "breaking change",
@@ -1073,15 +1347,15 @@
           "inverted": false,
           "returned": {
             "type": "noul",
-            "noul": 0.67,
+            "noul": 0.58,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.67,
-          "adds_to_load": 0.0737
+          "credit": 0.58,
+          "adds_to_load": 0.0638
         },
         "change_kind": {
           "label": "change kind",
@@ -1116,280 +1390,6 @@
           "returned": {
             "type": "noul",
             "noul": 0.13,
-            "choice": "",
-            "score": 0,
-            "confidence": 0,
-            "legend": null,
-            "probabilities": null
-          },
-          "credit": null,
-          "adds_to_load": null
-        },
-        "description_quality": {
-          "label": "description quality",
-          "type": "score",
-          "weight": 0.08,
-          "inverted": true,
-          "returned": {
-            "type": "score",
-            "noul": 0,
-            "choice": "",
-            "score": 1.54,
-            "confidence": 0.32,
-            "legend": {
-              "0": "Empty, or says nothing about what changed",
-              "1": "Names what changed",
-              "2": "Explains what changed, why, and how the author verified it"
-            },
-            "probabilities": {
-              "0": 0.01,
-              "1": 0.43,
-              "2": 0.56
-            }
-          },
-          "credit": 0.23,
-          "adds_to_load": 0.0184
-        },
-        "design_decisions": {
-          "label": "design decisions",
-          "type": "score",
-          "weight": 0.14,
-          "inverted": false,
-          "returned": {
-            "type": "score",
-            "noul": 0,
-            "choice": "",
-            "score": 2,
-            "confidence": 1,
-            "legend": {
-              "0": "None: the same edit repeated, or a value changed",
-              "1": "Local choices inside one function or file",
-              "2": "New abstractions, interfaces, or control flow"
-            },
-            "probabilities": {
-              "0": 0,
-              "1": 0,
-              "2": 1
-            }
-          },
-          "credit": 1,
-          "adds_to_load": 0.14
-        },
-        "has_tests": {
-          "label": "has tests",
-          "type": "noul",
-          "weight": 0.08,
-          "inverted": true,
-          "returned": {
-            "type": "noul",
-            "noul": 0.95,
-            "choice": "",
-            "score": 0,
-            "confidence": 0,
-            "legend": null,
-            "probabilities": null
-          },
-          "credit": 0.05,
-          "adds_to_load": 0.004
-        },
-        "infra_surface": {
-          "label": "infra surface",
-          "type": "noul",
-          "weight": 0.08,
-          "inverted": false,
-          "returned": {
-            "type": "noul",
-            "noul": 0.92,
-            "choice": "",
-            "score": 0,
-            "confidence": 0,
-            "legend": null,
-            "probabilities": null
-          },
-          "credit": 0.92,
-          "adds_to_load": 0.0736
-        },
-        "mechanical": {
-          "label": "mechanical",
-          "type": "noul",
-          "weight": 0.12,
-          "inverted": true,
-          "returned": {
-            "type": "noul",
-            "noul": 0.48,
-            "choice": "",
-            "score": 0,
-            "confidence": 0,
-            "legend": null,
-            "probabilities": null
-          },
-          "credit": 0.52,
-          "adds_to_load": 0.0624
-        },
-        "review_focus": {
-          "label": "review focus",
-          "type": "choice",
-          "weight": null,
-          "inverted": false,
-          "returned": {
-            "type": "choice",
-            "noul": 0,
-            "choice": "security",
-            "score": 0,
-            "confidence": 0.92,
-            "legend": null,
-            "probabilities": {
-              "compatibility": 0,
-              "correctness": 0.05,
-              "deployment": 0,
-              "readability": 0,
-              "security": 0.93,
-              "tests": 0.02
-            }
-          },
-          "credit": null,
-          "adds_to_load": null
-        },
-        "scope_creep": {
-          "label": "scope creep",
-          "type": "noul",
-          "weight": 0.09,
-          "inverted": false,
-          "returned": {
-            "type": "noul",
-            "noul": 0.42,
-            "choice": "",
-            "score": 0,
-            "confidence": 0,
-            "legend": null,
-            "probabilities": null
-          },
-          "credit": 0.42,
-          "adds_to_load": 0.0378
-        },
-        "security_surface": {
-          "label": "security surface",
-          "type": "noul",
-          "weight": 0.15,
-          "inverted": false,
-          "returned": {
-            "type": "noul",
-            "noul": 0.99,
-            "choice": "",
-            "score": 0,
-            "confidence": 0,
-            "legend": null,
-            "probabilities": null
-          },
-          "credit": 0.99,
-          "adds_to_load": 0.1485
-        }
-      }
-    },
-    {
-      "number": 1169,
-      "title": "feat(auth): Fine grained auth integration with external services",
-      "url": "https://github.com/agentic-community/mcp-gateway-registry/pull/1169",
-      "author": "nathanzilgo",
-      "changed_files": 16,
-      "additions": 2944,
-      "deletions": 0,
-      "review_load": 0.6976,
-      "consequence": 0.99,
-      "consequence_from": "security surface",
-      "route": "human-plus-author",
-      "route_decided_by": "both",
-      "downgrade": "evidence that security surface is covered, a test or a reviewer who owns it",
-      "tier": "high",
-      "size_floor": "high",
-      "raised_by_size": false,
-      "diff_coverage": 0.625,
-      "drivers": [
-        "security surface",
-        "design decisions",
-        "blast radius"
-      ],
-      "usage": {
-        "input_tokens": 7771,
-        "output_tokens": 302
-      },
-      "latency_ms": 118,
-      "questions": {
-        "blast_radius": {
-          "label": "blast radius",
-          "type": "score",
-          "weight": 0.15,
-          "inverted": false,
-          "returned": {
-            "type": "score",
-            "noul": 0,
-            "choice": "",
-            "score": 1.7,
-            "confidence": 0.55,
-            "legend": {
-              "0": "Confined to one file, or to documentation",
-              "1": "Confined to one module or feature area",
-              "2": "Reaches shared code paths that many callers depend on"
-            },
-            "probabilities": {
-              "0": 0,
-              "1": 0.3,
-              "2": 0.7
-            }
-          },
-          "credit": 0.85,
-          "adds_to_load": 0.1275
-        },
-        "breaking_change": {
-          "label": "breaking change",
-          "type": "noul",
-          "weight": 0.11,
-          "inverted": false,
-          "returned": {
-            "type": "noul",
-            "noul": 0.6,
-            "choice": "",
-            "score": 0,
-            "confidence": 0,
-            "legend": null,
-            "probabilities": null
-          },
-          "credit": 0.6,
-          "adds_to_load": 0.066
-        },
-        "change_kind": {
-          "label": "change kind",
-          "type": "choice",
-          "weight": null,
-          "inverted": false,
-          "returned": {
-            "type": "choice",
-            "noul": 0,
-            "choice": "feature",
-            "score": 0,
-            "confidence": 1,
-            "legend": null,
-            "probabilities": {
-              "bugfix": 0,
-              "config": 0,
-              "dependency": 0,
-              "docs": 0,
-              "feature": 1,
-              "refactor": 0,
-              "tests": 0
-            }
-          },
-          "credit": null,
-          "adds_to_load": null
-        },
-        "comment_awaits_author": {
-          "label": "comment awaits author",
-          "type": "noul",
-          "weight": null,
-          "inverted": false,
-          "returned": {
-            "type": "noul",
-            "noul": 0.12,
             "choice": "",
             "score": 0,
             "confidence": 0,
@@ -1473,15 +1473,15 @@
           "inverted": false,
           "returned": {
             "type": "noul",
-            "noul": 0.96,
+            "noul": 0.97,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.96,
-          "adds_to_load": 0.0768
+          "credit": 0.97,
+          "adds_to_load": 0.0776
         },
         "mechanical": {
           "label": "mechanical",
@@ -1490,15 +1490,15 @@
           "inverted": true,
           "returned": {
             "type": "noul",
-            "noul": 0.24,
+            "noul": 0.23,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.76,
-          "adds_to_load": 0.0912
+          "credit": 0.77,
+          "adds_to_load": 0.0924
         },
         "review_focus": {
           "label": "review focus",
@@ -1510,15 +1510,15 @@
             "noul": 0,
             "choice": "security",
             "score": 0,
-            "confidence": 0.89,
+            "confidence": 0.92,
             "legend": null,
             "probabilities": {
               "compatibility": 0.01,
               "correctness": 0.01,
               "deployment": 0,
               "readability": 0,
-              "security": 0.91,
-              "tests": 0.07
+              "security": 0.93,
+              "tests": 0.05
             }
           },
           "credit": null,
@@ -1531,15 +1531,15 @@
           "inverted": false,
           "returned": {
             "type": "noul",
-            "noul": 0.48,
+            "noul": 0.43,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.48,
-          "adds_to_load": 0.0432
+          "credit": 0.43,
+          "adds_to_load": 0.0387
         },
         "security_surface": {
           "label": "security surface",
@@ -1568,7 +1568,7 @@
       "changed_files": 16,
       "additions": 2150,
       "deletions": 9,
-      "review_load": 0.6723,
+      "review_load": 0.6752,
       "consequence": 0.99,
       "consequence_from": "security surface",
       "route": "human-plus-author",
@@ -1587,7 +1587,7 @@
         "input_tokens": 8567,
         "output_tokens": 302
       },
-      "latency_ms": 140,
+      "latency_ms": 62,
       "questions": {
         "blast_radius": {
           "label": "blast radius",
@@ -1598,8 +1598,8 @@
             "type": "score",
             "noul": 0,
             "choice": "",
-            "score": 1.97,
-            "confidence": 0.96,
+            "score": 1.96,
+            "confidence": 0.94,
             "legend": {
               "0": "Confined to one file, or to documentation",
               "1": "Confined to one module or feature area",
@@ -1607,12 +1607,12 @@
             },
             "probabilities": {
               "0": 0,
-              "1": 0.03,
-              "2": 0.97
+              "1": 0.04,
+              "2": 0.96
             }
           },
-          "credit": 0.985,
-          "adds_to_load": 0.1478
+          "credit": 0.98,
+          "adds_to_load": 0.147
         },
         "breaking_change": {
           "label": "breaking change",
@@ -1621,15 +1621,15 @@
           "inverted": false,
           "returned": {
             "type": "noul",
-            "noul": 0.49,
+            "noul": 0.52,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.49,
-          "adds_to_load": 0.0539
+          "credit": 0.52,
+          "adds_to_load": 0.0572
         },
         "change_kind": {
           "label": "change kind",
@@ -1708,16 +1708,16 @@
             "noul": 0,
             "choice": "",
             "score": 1.98,
-            "confidence": 0.98,
+            "confidence": 0.96,
             "legend": {
               "0": "None: the same edit repeated, or a value changed",
               "1": "Local choices inside one function or file",
               "2": "New abstractions, interfaces, or control flow"
             },
             "probabilities": {
-              "0": 0,
+              "0": 0.01,
               "1": 0.01,
-              "2": 0.99
+              "2": 0.98
             }
           },
           "credit": 0.99,
@@ -1730,15 +1730,15 @@
           "inverted": true,
           "returned": {
             "type": "noul",
-            "noul": 0.92,
+            "noul": 0.93,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.08,
-          "adds_to_load": 0.0064
+          "credit": 0.07,
+          "adds_to_load": 0.0056
         },
         "infra_surface": {
           "label": "infra surface",
@@ -1764,15 +1764,15 @@
           "inverted": true,
           "returned": {
             "type": "noul",
-            "noul": 0.38,
+            "noul": 0.37,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.62,
-          "adds_to_load": 0.0744
+          "credit": 0.63,
+          "adds_to_load": 0.0756
         },
         "review_focus": {
           "label": "review focus",
@@ -1784,15 +1784,15 @@
             "noul": 0,
             "choice": "security",
             "score": 0,
-            "confidence": 0.96,
+            "confidence": 0.94,
             "legend": null,
             "probabilities": {
               "compatibility": 0,
-              "correctness": 0.02,
+              "correctness": 0.03,
               "deployment": 0,
               "readability": 0,
-              "security": 0.97,
-              "tests": 0.01
+              "security": 0.95,
+              "tests": 0.02
             }
           },
           "credit": null,
@@ -1842,7 +1842,7 @@
       "changed_files": 31,
       "additions": 460,
       "deletions": 29,
-      "review_load": 0.6696,
+      "review_load": 0.6711,
       "consequence": 0.99,
       "consequence_from": "security surface",
       "route": "human-plus-author",
@@ -1861,7 +1861,7 @@
         "input_tokens": 8247,
         "output_tokens": 302
       },
-      "latency_ms": 126,
+      "latency_ms": 67,
       "questions": {
         "blast_radius": {
           "label": "blast radius",
@@ -1895,15 +1895,15 @@
           "inverted": false,
           "returned": {
             "type": "noul",
-            "noul": 0.43,
+            "noul": 0.45,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.43,
-          "adds_to_load": 0.0473
+          "credit": 0.45,
+          "adds_to_load": 0.0495
         },
         "change_kind": {
           "label": "change kind",
@@ -1915,14 +1915,14 @@
             "noul": 0,
             "choice": "config",
             "score": 0,
-            "confidence": 0.86,
+            "confidence": 0.87,
             "legend": null,
             "probabilities": {
               "bugfix": 0.02,
-              "config": 0.88,
+              "config": 0.89,
               "dependency": 0,
               "docs": 0,
-              "feature": 0.1,
+              "feature": 0.09,
               "refactor": 0,
               "tests": 0
             }
@@ -1956,8 +1956,8 @@
             "type": "score",
             "noul": 0,
             "choice": "",
-            "score": 1.43,
-            "confidence": 0.32,
+            "score": 1.46,
+            "confidence": 0.29,
             "legend": {
               "0": "Empty, or says nothing about what changed",
               "1": "Names what changed",
@@ -1965,12 +1965,12 @@
             },
             "probabilities": {
               "0": 0.01,
-              "1": 0.55,
-              "2": 0.44
+              "1": 0.53,
+              "2": 0.46
             }
           },
-          "credit": 0.285,
-          "adds_to_load": 0.0228
+          "credit": 0.27,
+          "adds_to_load": 0.0216
         },
         "design_decisions": {
           "label": "design decisions",
@@ -2021,15 +2021,15 @@
           "inverted": false,
           "returned": {
             "type": "noul",
-            "noul": 0.97,
+            "noul": 0.98,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.97,
-          "adds_to_load": 0.0776
+          "credit": 0.98,
+          "adds_to_load": 0.0784
         },
         "mechanical": {
           "label": "mechanical",
@@ -2038,15 +2038,15 @@
           "inverted": true,
           "returned": {
             "type": "noul",
-            "noul": 0.38,
+            "noul": 0.39,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.62,
-          "adds_to_load": 0.0744
+          "credit": 0.61,
+          "adds_to_load": 0.0732
         },
         "review_focus": {
           "label": "review focus",
@@ -2058,14 +2058,14 @@
             "noul": 0,
             "choice": "security",
             "score": 0,
-            "confidence": 0.77,
+            "confidence": 0.76,
             "legend": null,
             "probabilities": {
-              "compatibility": 0.1,
+              "compatibility": 0.11,
               "correctness": 0.05,
               "deployment": 0,
               "readability": 0,
-              "security": 0.81,
+              "security": 0.8,
               "tests": 0.04
             }
           },
@@ -2079,15 +2079,15 @@
           "inverted": false,
           "returned": {
             "type": "noul",
-            "noul": 0.33,
+            "noul": 0.34,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.33,
-          "adds_to_load": 0.0297
+          "credit": 0.34,
+          "adds_to_load": 0.0306
         },
         "security_surface": {
           "label": "security surface",
@@ -2116,7 +2116,7 @@
       "changed_files": 48,
       "additions": 5065,
       "deletions": 81,
-      "review_load": 0.6682,
+      "review_load": 0.667,
       "consequence": 1,
       "consequence_from": "blast radius",
       "route": "human-plus-author",
@@ -2135,7 +2135,7 @@
         "input_tokens": 8231,
         "output_tokens": 302
       },
-      "latency_ms": 135,
+      "latency_ms": 62,
       "questions": {
         "blast_radius": {
           "label": "blast radius",
@@ -2169,15 +2169,15 @@
           "inverted": false,
           "returned": {
             "type": "noul",
-            "noul": 0.76,
+            "noul": 0.78,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.76,
-          "adds_to_load": 0.0836
+          "credit": 0.78,
+          "adds_to_load": 0.0858
         },
         "change_kind": {
           "label": "change kind",
@@ -2278,15 +2278,15 @@
           "inverted": true,
           "returned": {
             "type": "noul",
-            "noul": 0.96,
+            "noul": 0.97,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.04,
-          "adds_to_load": 0.0032
+          "credit": 0.03,
+          "adds_to_load": 0.0024
         },
         "infra_surface": {
           "label": "infra surface",
@@ -2295,15 +2295,15 @@
           "inverted": false,
           "returned": {
             "type": "noul",
-            "noul": 0.92,
+            "noul": 0.91,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.92,
-          "adds_to_load": 0.0736
+          "credit": 0.91,
+          "adds_to_load": 0.0728
         },
         "mechanical": {
           "label": "mechanical",
@@ -2312,15 +2312,15 @@
           "inverted": true,
           "returned": {
             "type": "noul",
-            "noul": 0.53,
+            "noul": 0.51,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.47,
-          "adds_to_load": 0.0564
+          "credit": 0.49,
+          "adds_to_load": 0.0588
         },
         "review_focus": {
           "label": "review focus",
@@ -2332,14 +2332,14 @@
             "noul": 0,
             "choice": "security",
             "score": 0,
-            "confidence": 0.88,
+            "confidence": 0.86,
             "legend": null,
             "probabilities": {
               "compatibility": 0.01,
-              "correctness": 0.06,
+              "correctness": 0.08,
               "deployment": 0,
               "readability": 0,
-              "security": 0.9,
+              "security": 0.88,
               "tests": 0.03
             }
           },
@@ -2353,15 +2353,15 @@
           "inverted": false,
           "returned": {
             "type": "noul",
-            "noul": 0.31,
+            "noul": 0.28,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.31,
-          "adds_to_load": 0.0279
+          "credit": 0.28,
+          "adds_to_load": 0.0252
         },
         "security_surface": {
           "label": "security surface",
@@ -2370,15 +2370,15 @@
           "inverted": false,
           "returned": {
             "type": "noul",
-            "noul": 0.89,
+            "noul": 0.88,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.89,
-          "adds_to_load": 0.1335
+          "credit": 0.88,
+          "adds_to_load": 0.132
         }
       }
     },
@@ -2390,7 +2390,7 @@
       "changed_files": 93,
       "additions": 5888,
       "deletions": 2058,
-      "review_load": 0.6558,
+      "review_load": 0.657,
       "consequence": 1,
       "consequence_from": "blast radius",
       "route": "human-plus-author",
@@ -2409,7 +2409,7 @@
         "input_tokens": 9115,
         "output_tokens": 305
       },
-      "latency_ms": 126,
+      "latency_ms": 66,
       "questions": {
         "blast_radius": {
           "label": "blast radius",
@@ -2463,15 +2463,15 @@
             "noul": 0,
             "choice": "feature",
             "score": 0,
-            "confidence": 0.68,
+            "confidence": 0.67,
             "legend": null,
             "probabilities": {
               "bugfix": 0,
               "config": 0,
               "dependency": 0,
               "docs": 0,
-              "feature": 0.73,
-              "refactor": 0.27,
+              "feature": 0.72,
+              "refactor": 0.28,
               "tests": 0
             }
           },
@@ -2485,7 +2485,7 @@
           "inverted": false,
           "returned": {
             "type": "noul",
-            "noul": 0.11,
+            "noul": 0.1,
             "choice": "",
             "score": 0,
             "confidence": 0,
@@ -2504,8 +2504,8 @@
             "type": "score",
             "noul": 0,
             "choice": "",
-            "score": 1.73,
-            "confidence": 0.6,
+            "score": 1.74,
+            "confidence": 0.61,
             "legend": {
               "0": "Empty, or says nothing about what changed",
               "1": "Names what changed",
@@ -2513,12 +2513,286 @@
             },
             "probabilities": {
               "0": 0,
-              "1": 0.27,
-              "2": 0.73
+              "1": 0.26,
+              "2": 0.74
             }
           },
-          "credit": 0.135,
-          "adds_to_load": 0.0108
+          "credit": 0.13,
+          "adds_to_load": 0.0104
+        },
+        "design_decisions": {
+          "label": "design decisions",
+          "type": "score",
+          "weight": 0.14,
+          "inverted": false,
+          "returned": {
+            "type": "score",
+            "noul": 0,
+            "choice": "",
+            "score": 2,
+            "confidence": 1,
+            "legend": {
+              "0": "None: the same edit repeated, or a value changed",
+              "1": "Local choices inside one function or file",
+              "2": "New abstractions, interfaces, or control flow"
+            },
+            "probabilities": {
+              "0": 0,
+              "1": 0,
+              "2": 1
+            }
+          },
+          "credit": 1,
+          "adds_to_load": 0.14
+        },
+        "has_tests": {
+          "label": "has tests",
+          "type": "noul",
+          "weight": 0.08,
+          "inverted": true,
+          "returned": {
+            "type": "noul",
+            "noul": 0.95,
+            "choice": "",
+            "score": 0,
+            "confidence": 0,
+            "legend": null,
+            "probabilities": null
+          },
+          "credit": 0.05,
+          "adds_to_load": 0.004
+        },
+        "infra_surface": {
+          "label": "infra surface",
+          "type": "noul",
+          "weight": 0.08,
+          "inverted": false,
+          "returned": {
+            "type": "noul",
+            "noul": 0.3,
+            "choice": "",
+            "score": 0,
+            "confidence": 0,
+            "legend": null,
+            "probabilities": null
+          },
+          "credit": 0.3,
+          "adds_to_load": 0.024
+        },
+        "mechanical": {
+          "label": "mechanical",
+          "type": "noul",
+          "weight": 0.12,
+          "inverted": true,
+          "returned": {
+            "type": "noul",
+            "noul": 0.52,
+            "choice": "",
+            "score": 0,
+            "confidence": 0,
+            "legend": null,
+            "probabilities": null
+          },
+          "credit": 0.48,
+          "adds_to_load": 0.0576
+        },
+        "review_focus": {
+          "label": "review focus",
+          "type": "choice",
+          "weight": null,
+          "inverted": false,
+          "returned": {
+            "type": "choice",
+            "noul": 0,
+            "choice": "compatibility",
+            "score": 0,
+            "confidence": 0.27,
+            "legend": null,
+            "probabilities": {
+              "compatibility": 0.39,
+              "correctness": 0.26,
+              "deployment": 0.04,
+              "readability": 0,
+              "security": 0.27,
+              "tests": 0.04
+            }
+          },
+          "credit": null,
+          "adds_to_load": null
+        },
+        "scope_creep": {
+          "label": "scope creep",
+          "type": "noul",
+          "weight": 0.09,
+          "inverted": false,
+          "returned": {
+            "type": "noul",
+            "noul": 0.51,
+            "choice": "",
+            "score": 0,
+            "confidence": 0,
+            "legend": null,
+            "probabilities": null
+          },
+          "credit": 0.51,
+          "adds_to_load": 0.0459
+        },
+        "security_surface": {
+          "label": "security surface",
+          "type": "noul",
+          "weight": 0.15,
+          "inverted": false,
+          "returned": {
+            "type": "noul",
+            "noul": 0.98,
+            "choice": "",
+            "score": 0,
+            "confidence": 0,
+            "legend": null,
+            "probabilities": null
+          },
+          "credit": 0.98,
+          "adds_to_load": 0.147
+        }
+      }
+    },
+    {
+      "number": 1686,
+      "title": "feat(egress): add operator_credential mode to inject the shared backend credential",
+      "url": "https://github.com/agentic-community/mcp-gateway-registry/pull/1686",
+      "author": "doppelc",
+      "changed_files": 24,
+      "additions": 973,
+      "deletions": 179,
+      "review_load": 0.6484,
+      "consequence": 0.99,
+      "consequence_from": "security surface",
+      "route": "human-plus-author",
+      "route_decided_by": "both",
+      "downgrade": "evidence that security surface is covered, a test or a reviewer who owns it",
+      "tier": "high",
+      "size_floor": "medium",
+      "raised_by_size": false,
+      "diff_coverage": 0.5833,
+      "drivers": [
+        "blast radius",
+        "security surface",
+        "design decisions"
+      ],
+      "usage": {
+        "input_tokens": 8346,
+        "output_tokens": 302
+      },
+      "latency_ms": 71,
+      "questions": {
+        "blast_radius": {
+          "label": "blast radius",
+          "type": "score",
+          "weight": 0.15,
+          "inverted": false,
+          "returned": {
+            "type": "score",
+            "noul": 0,
+            "choice": "",
+            "score": 1.98,
+            "confidence": 0.97,
+            "legend": {
+              "0": "Confined to one file, or to documentation",
+              "1": "Confined to one module or feature area",
+              "2": "Reaches shared code paths that many callers depend on"
+            },
+            "probabilities": {
+              "0": 0,
+              "1": 0.02,
+              "2": 0.98
+            }
+          },
+          "credit": 0.99,
+          "adds_to_load": 0.1485
+        },
+        "breaking_change": {
+          "label": "breaking change",
+          "type": "noul",
+          "weight": 0.11,
+          "inverted": false,
+          "returned": {
+            "type": "noul",
+            "noul": 0.69,
+            "choice": "",
+            "score": 0,
+            "confidence": 0,
+            "legend": null,
+            "probabilities": null
+          },
+          "credit": 0.69,
+          "adds_to_load": 0.0759
+        },
+        "change_kind": {
+          "label": "change kind",
+          "type": "choice",
+          "weight": null,
+          "inverted": false,
+          "returned": {
+            "type": "choice",
+            "noul": 0,
+            "choice": "feature",
+            "score": 0,
+            "confidence": 1,
+            "legend": null,
+            "probabilities": {
+              "bugfix": 0,
+              "config": 0,
+              "dependency": 0,
+              "docs": 0,
+              "feature": 1,
+              "refactor": 0,
+              "tests": 0
+            }
+          },
+          "credit": null,
+          "adds_to_load": null
+        },
+        "comment_awaits_author": {
+          "label": "comment awaits author",
+          "type": "noul",
+          "weight": null,
+          "inverted": false,
+          "returned": {
+            "type": "noul",
+            "noul": 0.13,
+            "choice": "",
+            "score": 0,
+            "confidence": 0,
+            "legend": null,
+            "probabilities": null
+          },
+          "credit": null,
+          "adds_to_load": null
+        },
+        "description_quality": {
+          "label": "description quality",
+          "type": "score",
+          "weight": 0.08,
+          "inverted": true,
+          "returned": {
+            "type": "score",
+            "noul": 0,
+            "choice": "",
+            "score": 1.5,
+            "confidence": 0.25,
+            "legend": {
+              "0": "Empty, or says nothing about what changed",
+              "1": "Names what changed",
+              "2": "Explains what changed, why, and how the author verified it"
+            },
+            "probabilities": {
+              "0": 0,
+              "1": 0.5,
+              "2": 0.5
+            }
+          },
+          "credit": 0.25,
+          "adds_to_load": 0.02
         },
         "design_decisions": {
           "label": "design decisions",
@@ -2552,15 +2826,15 @@
           "inverted": true,
           "returned": {
             "type": "noul",
-            "noul": 0.95,
+            "noul": 0.96,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.05,
-          "adds_to_load": 0.004
+          "credit": 0.04,
+          "adds_to_load": 0.0032
         },
         "infra_surface": {
           "label": "infra surface",
@@ -2569,15 +2843,15 @@
           "inverted": false,
           "returned": {
             "type": "noul",
-            "noul": 0.27,
+            "noul": 0.13,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.27,
-          "adds_to_load": 0.0216
+          "credit": 0.13,
+          "adds_to_load": 0.0104
         },
         "mechanical": {
           "label": "mechanical",
@@ -2586,15 +2860,15 @@
           "inverted": true,
           "returned": {
             "type": "noul",
-            "noul": 0.5,
+            "noul": 0.37,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.5,
-          "adds_to_load": 0.06
+          "credit": 0.63,
+          "adds_to_load": 0.0756
         },
         "review_focus": {
           "label": "review focus",
@@ -2604,17 +2878,17 @@
           "returned": {
             "type": "choice",
             "noul": 0,
-            "choice": "compatibility",
+            "choice": "security",
             "score": 0,
-            "confidence": 0.3,
+            "confidence": 0.96,
             "legend": null,
             "probabilities": {
-              "compatibility": 0.42,
-              "correctness": 0.24,
-              "deployment": 0.05,
+              "compatibility": 0,
+              "correctness": 0.02,
+              "deployment": 0,
               "readability": 0,
-              "security": 0.26,
-              "tests": 0.03
+              "security": 0.97,
+              "tests": 0.01
             }
           },
           "credit": null,
@@ -2627,15 +2901,15 @@
           "inverted": false,
           "returned": {
             "type": "noul",
-            "noul": 0.5,
+            "noul": 0.3,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.5,
-          "adds_to_load": 0.045
+          "credit": 0.3,
+          "adds_to_load": 0.027
         },
         "security_surface": {
           "label": "security surface",
@@ -2644,15 +2918,15 @@
           "inverted": false,
           "returned": {
             "type": "noul",
-            "noul": 0.98,
+            "noul": 0.99,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.98,
-          "adds_to_load": 0.147
+          "credit": 0.99,
+          "adds_to_load": 0.1485
         }
       }
     },
@@ -2664,12 +2938,12 @@
       "changed_files": 28,
       "additions": 715,
       "deletions": 59,
-      "review_load": 0.6453,
+      "review_load": 0.6481,
       "consequence": 0.95,
-      "consequence_from": "infra surface",
+      "consequence_from": "security surface",
       "route": "human-plus-author",
       "route_decided_by": "both",
-      "downgrade": "evidence that infra surface is covered, a test or a reviewer who owns it",
+      "downgrade": "evidence that security surface is covered, a test or a reviewer who owns it",
       "tier": "high",
       "size_floor": "medium",
       "raised_by_size": false,
@@ -2683,7 +2957,7 @@
         "input_tokens": 8490,
         "output_tokens": 302
       },
-      "latency_ms": 133,
+      "latency_ms": 66,
       "questions": {
         "blast_radius": {
           "label": "blast radius",
@@ -2694,8 +2968,8 @@
             "type": "score",
             "noul": 0,
             "choice": "",
-            "score": 1.8,
-            "confidence": 0.7,
+            "score": 1.78,
+            "confidence": 0.67,
             "legend": {
               "0": "Confined to one file, or to documentation",
               "1": "Confined to one module or feature area",
@@ -2703,12 +2977,12 @@
             },
             "probabilities": {
               "0": 0,
-              "1": 0.2,
-              "2": 0.8
+              "1": 0.22,
+              "2": 0.78
             }
           },
-          "credit": 0.9,
-          "adds_to_load": 0.135
+          "credit": 0.89,
+          "adds_to_load": 0.1335
         },
         "breaking_change": {
           "label": "breaking change",
@@ -2717,15 +2991,15 @@
           "inverted": false,
           "returned": {
             "type": "noul",
-            "noul": 0.55,
+            "noul": 0.54,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.55,
-          "adds_to_load": 0.0605
+          "credit": 0.54,
+          "adds_to_load": 0.0594
         },
         "change_kind": {
           "label": "change kind",
@@ -2737,14 +3011,14 @@
             "noul": 0,
             "choice": "feature",
             "score": 0,
-            "confidence": 0.43,
+            "confidence": 0.52,
             "legend": null,
             "probabilities": {
-              "bugfix": 0.47,
-              "config": 0.02,
+              "bugfix": 0.38,
+              "config": 0.03,
               "dependency": 0,
               "docs": 0,
-              "feature": 0.51,
+              "feature": 0.59,
               "refactor": 0,
               "tests": 0
             }
@@ -2803,7 +3077,7 @@
             "type": "score",
             "noul": 0,
             "choice": "",
-            "score": 1.95,
+            "score": 1.96,
             "confidence": 0.92,
             "legend": {
               "0": "None: the same edit repeated, or a value changed",
@@ -2816,8 +3090,8 @@
               "2": 0.96
             }
           },
-          "credit": 0.975,
-          "adds_to_load": 0.1365
+          "credit": 0.98,
+          "adds_to_load": 0.1372
         },
         "has_tests": {
           "label": "has tests",
@@ -2826,15 +3100,15 @@
           "inverted": true,
           "returned": {
             "type": "noul",
-            "noul": 0.89,
+            "noul": 0.87,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.11,
-          "adds_to_load": 0.0088
+          "credit": 0.13,
+          "adds_to_load": 0.0104
         },
         "infra_surface": {
           "label": "infra surface",
@@ -2843,15 +3117,15 @@
           "inverted": false,
           "returned": {
             "type": "noul",
-            "noul": 0.95,
+            "noul": 0.94,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.95,
-          "adds_to_load": 0.076
+          "credit": 0.94,
+          "adds_to_load": 0.0752
         },
         "mechanical": {
           "label": "mechanical",
@@ -2860,15 +3134,15 @@
           "inverted": true,
           "returned": {
             "type": "noul",
-            "noul": 0.61,
+            "noul": 0.62,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.39,
-          "adds_to_load": 0.0468
+          "credit": 0.38,
+          "adds_to_load": 0.0456
         },
         "review_focus": {
           "label": "review focus",
@@ -2883,12 +3157,12 @@
             "confidence": 0.33,
             "legend": null,
             "probabilities": {
-              "compatibility": 0.02,
-              "correctness": 0.39,
+              "compatibility": 0.03,
+              "correctness": 0.37,
               "deployment": 0,
               "readability": 0,
               "security": 0.44,
-              "tests": 0.15
+              "tests": 0.16
             }
           },
           "credit": null,
@@ -2901,15 +3175,15 @@
           "inverted": false,
           "returned": {
             "type": "noul",
-            "noul": 0.43,
+            "noul": 0.47,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.43,
-          "adds_to_load": 0.0387
+          "credit": 0.47,
+          "adds_to_load": 0.0423
         },
         "security_surface": {
           "label": "security surface",
@@ -2918,46 +3192,46 @@
           "inverted": false,
           "returned": {
             "type": "noul",
-            "noul": 0.94,
+            "noul": 0.95,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.94,
-          "adds_to_load": 0.141
+          "credit": 0.95,
+          "adds_to_load": 0.1425
         }
       }
     },
     {
-      "number": 1686,
-      "title": "feat(egress): add operator_credential mode to inject the shared backend credential",
-      "url": "https://github.com/agentic-community/mcp-gateway-registry/pull/1686",
-      "author": "doppelc",
-      "changed_files": 24,
-      "additions": 973,
-      "deletions": 179,
-      "review_load": 0.6434,
-      "consequence": 0.99,
-      "consequence_from": "security surface",
+      "number": 2229,
+      "title": "chore(modules): extract shared runtime modules and remove cross-service duplication",
+      "url": "https://github.com/agentic-community/mcp-gateway-registry/pull/2229",
+      "author": "omrishiv",
+      "changed_files": 648,
+      "additions": 12903,
+      "deletions": 11810,
+      "review_load": 0.6411,
+      "consequence": 1,
+      "consequence_from": "blast radius",
       "route": "human-plus-author",
       "route_decided_by": "both",
-      "downgrade": "evidence that security surface is covered, a test or a reviewer who owns it",
+      "downgrade": "evidence that blast radius is covered, a test or a reviewer who owns it",
       "tier": "high",
-      "size_floor": "medium",
+      "size_floor": "high",
       "raised_by_size": false,
-      "diff_coverage": 0.5833,
+      "diff_coverage": 0.1173,
       "drivers": [
         "blast radius",
         "security surface",
         "design decisions"
       ],
       "usage": {
-        "input_tokens": 8346,
-        "output_tokens": 302
+        "input_tokens": 9548,
+        "output_tokens": 303
       },
-      "latency_ms": 135,
+      "latency_ms": 76,
       "questions": {
         "blast_radius": {
           "label": "blast radius",
@@ -2968,8 +3242,8 @@
             "type": "score",
             "noul": 0,
             "choice": "",
-            "score": 1.98,
-            "confidence": 0.97,
+            "score": 2,
+            "confidence": 1,
             "legend": {
               "0": "Confined to one file, or to documentation",
               "1": "Confined to one module or feature area",
@@ -2977,12 +3251,12 @@
             },
             "probabilities": {
               "0": 0,
-              "1": 0.02,
-              "2": 0.98
+              "1": 0,
+              "2": 1
             }
           },
-          "credit": 0.99,
-          "adds_to_load": 0.1485
+          "credit": 1,
+          "adds_to_load": 0.15
         },
         "breaking_change": {
           "label": "breaking change",
@@ -2991,15 +3265,15 @@
           "inverted": false,
           "returned": {
             "type": "noul",
-            "noul": 0.67,
+            "noul": 0.17,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.67,
-          "adds_to_load": 0.0737
+          "credit": 0.17,
+          "adds_to_load": 0.0187
         },
         "change_kind": {
           "label": "change kind",
@@ -3009,7 +3283,7 @@
           "returned": {
             "type": "choice",
             "noul": 0,
-            "choice": "feature",
+            "choice": "refactor",
             "score": 0,
             "confidence": 1,
             "legend": null,
@@ -3018,8 +3292,8 @@
               "config": 0,
               "dependency": 0,
               "docs": 0,
-              "feature": 1,
-              "refactor": 0,
+              "feature": 0,
+              "refactor": 1,
               "tests": 0
             }
           },
@@ -3033,7 +3307,7 @@
           "inverted": false,
           "returned": {
             "type": "noul",
-            "noul": 0.14,
+            "noul": 0.11,
             "choice": "",
             "score": 0,
             "confidence": 0,
@@ -3052,8 +3326,8 @@
             "type": "score",
             "noul": 0,
             "choice": "",
-            "score": 1.52,
-            "confidence": 0.28,
+            "score": 1.82,
+            "confidence": 0.73,
             "legend": {
               "0": "Empty, or says nothing about what changed",
               "1": "Names what changed",
@@ -3061,12 +3335,12 @@
             },
             "probabilities": {
               "0": 0,
-              "1": 0.48,
-              "2": 0.52
+              "1": 0.18,
+              "2": 0.82
             }
           },
-          "credit": 0.24,
-          "adds_to_load": 0.0192
+          "credit": 0.09,
+          "adds_to_load": 0.0072
         },
         "design_decisions": {
           "label": "design decisions",
@@ -3077,21 +3351,21 @@
             "type": "score",
             "noul": 0,
             "choice": "",
-            "score": 2,
-            "confidence": 1,
+            "score": 1.99,
+            "confidence": 0.97,
             "legend": {
               "0": "None: the same edit repeated, or a value changed",
               "1": "Local choices inside one function or file",
               "2": "New abstractions, interfaces, or control flow"
             },
             "probabilities": {
-              "0": 0,
+              "0": 0.01,
               "1": 0,
-              "2": 1
+              "2": 0.99
             }
           },
-          "credit": 1,
-          "adds_to_load": 0.14
+          "credit": 0.995,
+          "adds_to_load": 0.1393
         },
         "has_tests": {
           "label": "has tests",
@@ -3100,15 +3374,15 @@
           "inverted": true,
           "returned": {
             "type": "noul",
-            "noul": 0.96,
+            "noul": 0.74,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.04,
-          "adds_to_load": 0.0032
+          "credit": 0.26,
+          "adds_to_load": 0.0208
         },
         "infra_surface": {
           "label": "infra surface",
@@ -3117,15 +3391,15 @@
           "inverted": false,
           "returned": {
             "type": "noul",
-            "noul": 0.13,
+            "noul": 0.99,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.13,
-          "adds_to_load": 0.0104
+          "credit": 0.99,
+          "adds_to_load": 0.0792
         },
         "mechanical": {
           "label": "mechanical",
@@ -3134,15 +3408,15 @@
           "inverted": true,
           "returned": {
             "type": "noul",
-            "noul": 0.4,
+            "noul": 0.64,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.6,
-          "adds_to_load": 0.072
+          "credit": 0.36,
+          "adds_to_load": 0.0432
         },
         "review_focus": {
           "label": "review focus",
@@ -3154,15 +3428,15 @@
             "noul": 0,
             "choice": "security",
             "score": 0,
-            "confidence": 0.96,
+            "confidence": 0.45,
             "legend": null,
             "probabilities": {
-              "compatibility": 0,
-              "correctness": 0.02,
-              "deployment": 0,
-              "readability": 0,
-              "security": 0.97,
-              "tests": 0.01
+              "compatibility": 0.25,
+              "correctness": 0.07,
+              "deployment": 0.06,
+              "readability": 0.01,
+              "security": 0.54,
+              "tests": 0.07
             }
           },
           "credit": null,
@@ -3175,15 +3449,15 @@
           "inverted": false,
           "returned": {
             "type": "noul",
-            "noul": 0.31,
+            "noul": 0.38,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.31,
-          "adds_to_load": 0.0279
+          "credit": 0.38,
+          "adds_to_load": 0.0342
         },
         "security_surface": {
           "label": "security surface",
@@ -3212,26 +3486,26 @@
       "changed_files": 9,
       "additions": 434,
       "deletions": 30,
-      "review_load": 0.6357,
-      "consequence": 0.89,
-      "consequence_from": "blast radius",
+      "review_load": 0.6332,
+      "consequence": 0.9,
+      "consequence_from": "breaking change",
       "route": "human-plus-author",
       "route_decided_by": "both",
-      "downgrade": "evidence that blast radius is covered, a test or a reviewer who owns it",
+      "downgrade": "evidence that breaking change is covered, a test or a reviewer who owns it",
       "tier": "high",
       "size_floor": "low",
       "raised_by_size": false,
       "diff_coverage": 0.8889,
       "drivers": [
-        "blast radius",
         "design decisions",
+        "blast radius",
         "security surface"
       ],
       "usage": {
         "input_tokens": 7778,
         "output_tokens": 305
       },
-      "latency_ms": 104,
+      "latency_ms": 62,
       "questions": {
         "blast_radius": {
           "label": "blast radius",
@@ -3242,8 +3516,8 @@
             "type": "score",
             "noul": 0,
             "choice": "",
-            "score": 1.89,
-            "confidence": 0.84,
+            "score": 1.84,
+            "confidence": 0.76,
             "legend": {
               "0": "Confined to one file, or to documentation",
               "1": "Confined to one module or feature area",
@@ -3251,12 +3525,12 @@
             },
             "probabilities": {
               "0": 0,
-              "1": 0.11,
-              "2": 0.89
+              "1": 0.16,
+              "2": 0.84
             }
           },
-          "credit": 0.945,
-          "adds_to_load": 0.1418
+          "credit": 0.92,
+          "adds_to_load": 0.138
         },
         "breaking_change": {
           "label": "breaking change",
@@ -3265,15 +3539,15 @@
           "inverted": false,
           "returned": {
             "type": "noul",
-            "noul": 0.89,
+            "noul": 0.9,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.89,
-          "adds_to_load": 0.0979
+          "credit": 0.9,
+          "adds_to_load": 0.099
         },
         "change_kind": {
           "label": "change kind",
@@ -3391,15 +3665,15 @@
           "inverted": false,
           "returned": {
             "type": "noul",
-            "noul": 0.43,
+            "noul": 0.44,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.43,
-          "adds_to_load": 0.0344
+          "credit": 0.44,
+          "adds_to_load": 0.0352
         },
         "mechanical": {
           "label": "mechanical",
@@ -3408,15 +3682,15 @@
           "inverted": true,
           "returned": {
             "type": "noul",
-            "noul": 0.4,
+            "noul": 0.39,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.6,
-          "adds_to_load": 0.072
+          "credit": 0.61,
+          "adds_to_load": 0.0732
         },
         "review_focus": {
           "label": "review focus",
@@ -3428,15 +3702,15 @@
             "noul": 0,
             "choice": "correctness",
             "score": 0,
-            "confidence": 0.59,
+            "confidence": 0.57,
             "legend": null,
             "probabilities": {
               "compatibility": 0.2,
-              "correctness": 0.66,
+              "correctness": 0.64,
               "deployment": 0,
               "readability": 0,
-              "security": 0.04,
-              "tests": 0.1
+              "security": 0.05,
+              "tests": 0.11
             }
           },
           "credit": null,
@@ -3449,15 +3723,15 @@
           "inverted": false,
           "returned": {
             "type": "noul",
-            "noul": 0.16,
+            "noul": 0.14,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.16,
-          "adds_to_load": 0.0144
+          "credit": 0.14,
+          "adds_to_load": 0.0126
         },
         "security_surface": {
           "label": "security surface",
@@ -3486,7 +3760,7 @@
       "changed_files": 11,
       "additions": 102,
       "deletions": 20,
-      "review_load": 0.5939,
+      "review_load": 0.5907,
       "consequence": 0.99,
       "consequence_from": "blast radius",
       "route": "human-required",
@@ -3505,7 +3779,7 @@
         "input_tokens": 5706,
         "output_tokens": 305
       },
-      "latency_ms": 123,
+      "latency_ms": 62,
       "questions": {
         "blast_radius": {
           "label": "blast radius",
@@ -3539,15 +3813,15 @@
           "inverted": false,
           "returned": {
             "type": "noul",
-            "noul": 0.38,
+            "noul": 0.36,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.38,
-          "adds_to_load": 0.0418
+          "credit": 0.36,
+          "adds_to_load": 0.0396
         },
         "change_kind": {
           "label": "change kind",
@@ -3559,288 +3833,14 @@
             "noul": 0,
             "choice": "bugfix",
             "score": 0,
-            "confidence": 1,
+            "confidence": 0.98,
             "legend": null,
             "probabilities": {
-              "bugfix": 1,
+              "bugfix": 0.98,
               "config": 0,
               "dependency": 0,
               "docs": 0,
-              "feature": 0,
-              "refactor": 0,
-              "tests": 0
-            }
-          },
-          "credit": null,
-          "adds_to_load": null
-        },
-        "comment_awaits_author": {
-          "label": "comment awaits author",
-          "type": "noul",
-          "weight": null,
-          "inverted": false,
-          "returned": {
-            "type": "noul",
-            "noul": 0.12,
-            "choice": "",
-            "score": 0,
-            "confidence": 0,
-            "legend": null,
-            "probabilities": null
-          },
-          "credit": null,
-          "adds_to_load": null
-        },
-        "description_quality": {
-          "label": "description quality",
-          "type": "score",
-          "weight": 0.08,
-          "inverted": true,
-          "returned": {
-            "type": "score",
-            "noul": 0,
-            "choice": "",
-            "score": 2,
-            "confidence": 1,
-            "legend": {
-              "0": "Empty, or says nothing about what changed",
-              "1": "Names what changed",
-              "2": "Explains what changed, why, and how the author verified it"
-            },
-            "probabilities": {
-              "0": 0,
-              "1": 0,
-              "2": 1
-            }
-          },
-          "credit": 0,
-          "adds_to_load": 0
-        },
-        "design_decisions": {
-          "label": "design decisions",
-          "type": "score",
-          "weight": 0.14,
-          "inverted": false,
-          "returned": {
-            "type": "score",
-            "noul": 0,
-            "choice": "",
-            "score": 1.84,
-            "confidence": 0.74,
-            "legend": {
-              "0": "None: the same edit repeated, or a value changed",
-              "1": "Local choices inside one function or file",
-              "2": "New abstractions, interfaces, or control flow"
-            },
-            "probabilities": {
-              "0": 0.04,
-              "1": 0.09,
-              "2": 0.87
-            }
-          },
-          "credit": 0.92,
-          "adds_to_load": 0.1288
-        },
-        "has_tests": {
-          "label": "has tests",
-          "type": "noul",
-          "weight": 0.08,
-          "inverted": true,
-          "returned": {
-            "type": "noul",
-            "noul": 0.93,
-            "choice": "",
-            "score": 0,
-            "confidence": 0,
-            "legend": null,
-            "probabilities": null
-          },
-          "credit": 0.07,
-          "adds_to_load": 0.0056
-        },
-        "infra_surface": {
-          "label": "infra surface",
-          "type": "noul",
-          "weight": 0.08,
-          "inverted": false,
-          "returned": {
-            "type": "noul",
-            "noul": 0.88,
-            "choice": "",
-            "score": 0,
-            "confidence": 0,
-            "legend": null,
-            "probabilities": null
-          },
-          "credit": 0.88,
-          "adds_to_load": 0.0704
-        },
-        "mechanical": {
-          "label": "mechanical",
-          "type": "noul",
-          "weight": 0.12,
-          "inverted": true,
-          "returned": {
-            "type": "noul",
-            "noul": 0.71,
-            "choice": "",
-            "score": 0,
-            "confidence": 0,
-            "legend": null,
-            "probabilities": null
-          },
-          "credit": 0.29,
-          "adds_to_load": 0.0348
-        },
-        "review_focus": {
-          "label": "review focus",
-          "type": "choice",
-          "weight": null,
-          "inverted": false,
-          "returned": {
-            "type": "choice",
-            "noul": 0,
-            "choice": "correctness",
-            "score": 0,
-            "confidence": 0.71,
-            "legend": null,
-            "probabilities": {
-              "compatibility": 0.13,
-              "correctness": 0.76,
-              "deployment": 0,
-              "readability": 0,
-              "security": 0.02,
-              "tests": 0.09
-            }
-          },
-          "credit": null,
-          "adds_to_load": null
-        },
-        "scope_creep": {
-          "label": "scope creep",
-          "type": "noul",
-          "weight": 0.09,
-          "inverted": false,
-          "returned": {
-            "type": "noul",
-            "noul": 0.18,
-            "choice": "",
-            "score": 0,
-            "confidence": 0,
-            "legend": null,
-            "probabilities": null
-          },
-          "credit": 0.18,
-          "adds_to_load": 0.0162
-        },
-        "security_surface": {
-          "label": "security surface",
-          "type": "noul",
-          "weight": 0.15,
-          "inverted": false,
-          "returned": {
-            "type": "noul",
-            "noul": 0.98,
-            "choice": "",
-            "score": 0,
-            "confidence": 0,
-            "legend": null,
-            "probabilities": null
-          },
-          "credit": 0.98,
-          "adds_to_load": 0.147
-        }
-      }
-    },
-    {
-      "number": 2140,
-      "title": "fix(health): surface failure reason on all unhealthy server statuses",
-      "url": "https://github.com/agentic-community/mcp-gateway-registry/pull/2140",
-      "author": "vishsec",
-      "changed_files": 7,
-      "additions": 130,
-      "deletions": 12,
-      "review_load": 0.5858,
-      "consequence": 0.95,
-      "consequence_from": "blast radius",
-      "route": "human-required",
-      "route_decided_by": "consequence",
-      "downgrade": "evidence that blast radius is covered, a test or a reviewer who owns it",
-      "tier": "medium",
-      "size_floor": "low",
-      "raised_by_size": false,
-      "diff_coverage": 1,
-      "drivers": [
-        "blast radius",
-        "design decisions",
-        "security surface"
-      ],
-      "usage": {
-        "input_tokens": 5937,
-        "output_tokens": 302
-      },
-      "latency_ms": 115,
-      "questions": {
-        "blast_radius": {
-          "label": "blast radius",
-          "type": "score",
-          "weight": 0.15,
-          "inverted": false,
-          "returned": {
-            "type": "score",
-            "noul": 0,
-            "choice": "",
-            "score": 1.95,
-            "confidence": 0.92,
-            "legend": {
-              "0": "Confined to one file, or to documentation",
-              "1": "Confined to one module or feature area",
-              "2": "Reaches shared code paths that many callers depend on"
-            },
-            "probabilities": {
-              "0": 0,
-              "1": 0.05,
-              "2": 0.95
-            }
-          },
-          "credit": 0.975,
-          "adds_to_load": 0.1463
-        },
-        "breaking_change": {
-          "label": "breaking change",
-          "type": "noul",
-          "weight": 0.11,
-          "inverted": false,
-          "returned": {
-            "type": "noul",
-            "noul": 0.7,
-            "choice": "",
-            "score": 0,
-            "confidence": 0,
-            "legend": null,
-            "probabilities": null
-          },
-          "credit": 0.7,
-          "adds_to_load": 0.077
-        },
-        "change_kind": {
-          "label": "change kind",
-          "type": "choice",
-          "weight": null,
-          "inverted": false,
-          "returned": {
-            "type": "choice",
-            "noul": 0,
-            "choice": "feature",
-            "score": 0,
-            "confidence": 0.5,
-            "legend": null,
-            "probabilities": {
-              "bugfix": 0.43,
-              "config": 0,
-              "dependency": 0,
-              "docs": 0,
-              "feature": 0.57,
+              "feature": 0.02,
               "refactor": 0,
               "tests": 0
             }
@@ -3899,21 +3899,21 @@
             "type": "score",
             "noul": 0,
             "choice": "",
-            "score": 1.99,
-            "confidence": 0.98,
+            "score": 1.86,
+            "confidence": 0.79,
             "legend": {
               "0": "None: the same edit repeated, or a value changed",
               "1": "Local choices inside one function or file",
               "2": "New abstractions, interfaces, or control flow"
             },
             "probabilities": {
-              "0": 0,
-              "1": 0.01,
-              "2": 0.99
+              "0": 0.03,
+              "1": 0.08,
+              "2": 0.89
             }
           },
-          "credit": 0.995,
-          "adds_to_load": 0.1393
+          "credit": 0.93,
+          "adds_to_load": 0.1302
         },
         "has_tests": {
           "label": "has tests",
@@ -3922,15 +3922,15 @@
           "inverted": true,
           "returned": {
             "type": "noul",
-            "noul": 0.97,
+            "noul": 0.93,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.03,
-          "adds_to_load": 0.0024
+          "credit": 0.07,
+          "adds_to_load": 0.0056
         },
         "infra_surface": {
           "label": "infra surface",
@@ -3939,15 +3939,15 @@
           "inverted": false,
           "returned": {
             "type": "noul",
-            "noul": 0.05,
+            "noul": 0.88,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.05,
-          "adds_to_load": 0.004
+          "credit": 0.88,
+          "adds_to_load": 0.0704
         },
         "mechanical": {
           "label": "mechanical",
@@ -3956,15 +3956,15 @@
           "inverted": true,
           "returned": {
             "type": "noul",
-            "noul": 0.38,
+            "noul": 0.73,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.62,
-          "adds_to_load": 0.0744
+          "credit": 0.27,
+          "adds_to_load": 0.0324
         },
         "review_focus": {
           "label": "review focus",
@@ -3974,17 +3974,17 @@
           "returned": {
             "type": "choice",
             "noul": 0,
-            "choice": "security",
+            "choice": "correctness",
             "score": 0,
-            "confidence": 0.5,
+            "confidence": 0.7,
             "legend": null,
             "probabilities": {
-              "compatibility": 0.07,
-              "correctness": 0.28,
+              "compatibility": 0.13,
+              "correctness": 0.75,
               "deployment": 0,
               "readability": 0,
-              "security": 0.58,
-              "tests": 0.07
+              "security": 0.03,
+              "tests": 0.09
             }
           },
           "credit": null,
@@ -3997,15 +3997,15 @@
           "inverted": false,
           "returned": {
             "type": "noul",
-            "noul": 0.3,
+            "noul": 0.18,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.3,
-          "adds_to_load": 0.027
+          "credit": 0.18,
+          "adds_to_load": 0.0162
         },
         "security_surface": {
           "label": "security surface",
@@ -4014,15 +4014,15 @@
           "inverted": false,
           "returned": {
             "type": "noul",
-            "noul": 0.77,
+            "noul": 0.98,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.77,
-          "adds_to_load": 0.1155
+          "credit": 0.98,
+          "adds_to_load": 0.147
         }
       }
     },
@@ -4034,8 +4034,8 @@
       "changed_files": 10,
       "additions": 3538,
       "deletions": 45,
-      "review_load": 0.5849,
-      "consequence": 0.98,
+      "review_load": 0.5874,
+      "consequence": 0.99,
       "consequence_from": "security surface",
       "route": "human-required",
       "route_decided_by": "consequence",
@@ -4053,7 +4053,7 @@
         "input_tokens": 5960,
         "output_tokens": 302
       },
-      "latency_ms": 110,
+      "latency_ms": 54,
       "questions": {
         "blast_radius": {
           "label": "blast radius",
@@ -4064,8 +4064,8 @@
             "type": "score",
             "noul": 0,
             "choice": "",
-            "score": 1.81,
-            "confidence": 0.72,
+            "score": 1.84,
+            "confidence": 0.76,
             "legend": {
               "0": "Confined to one file, or to documentation",
               "1": "Confined to one module or feature area",
@@ -4073,12 +4073,12 @@
             },
             "probabilities": {
               "0": 0,
-              "1": 0.19,
-              "2": 0.81
+              "1": 0.16,
+              "2": 0.84
             }
           },
-          "credit": 0.905,
-          "adds_to_load": 0.1358
+          "credit": 0.92,
+          "adds_to_load": 0.138
         },
         "breaking_change": {
           "label": "breaking change",
@@ -4230,15 +4230,15 @@
           "inverted": true,
           "returned": {
             "type": "noul",
-            "noul": 0.27,
+            "noul": 0.28,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.73,
-          "adds_to_load": 0.0876
+          "credit": 0.72,
+          "adds_to_load": 0.0864
         },
         "review_focus": {
           "label": "review focus",
@@ -4250,15 +4250,15 @@
             "noul": 0,
             "choice": "security",
             "score": 0,
-            "confidence": 0.95,
+            "confidence": 0.93,
             "legend": null,
             "probabilities": {
               "compatibility": 0,
               "correctness": 0.02,
               "deployment": 0,
               "readability": 0,
-              "security": 0.96,
-              "tests": 0.02
+              "security": 0.94,
+              "tests": 0.04
             }
           },
           "credit": null,
@@ -4288,46 +4288,46 @@
           "inverted": false,
           "returned": {
             "type": "noul",
-            "noul": 0.98,
+            "noul": 0.99,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.98,
-          "adds_to_load": 0.147
+          "credit": 0.99,
+          "adds_to_load": 0.1485
         }
       }
     },
     {
-      "number": 2164,
-      "title": "fix(mcpgw): add the IDE OAuth client id to the connect command",
-      "url": "https://github.com/agentic-community/mcp-gateway-registry/pull/2164",
-      "author": "BenWolstencroft",
-      "changed_files": 9,
-      "additions": 240,
-      "deletions": 4,
-      "review_load": 0.5748,
-      "consequence": 0.97,
-      "consequence_from": "security surface",
+      "number": 2140,
+      "title": "fix(health): surface failure reason on all unhealthy server statuses",
+      "url": "https://github.com/agentic-community/mcp-gateway-registry/pull/2140",
+      "author": "vishsec",
+      "changed_files": 7,
+      "additions": 130,
+      "deletions": 12,
+      "review_load": 0.5865,
+      "consequence": 0.96,
+      "consequence_from": "blast radius",
       "route": "human-required",
       "route_decided_by": "consequence",
-      "downgrade": "evidence that security surface is covered, a test or a reviewer who owns it",
+      "downgrade": "evidence that blast radius is covered, a test or a reviewer who owns it",
       "tier": "medium",
       "size_floor": "low",
       "raised_by_size": false,
       "diff_coverage": 1,
       "drivers": [
-        "security surface",
+        "blast radius",
         "design decisions",
-        "blast radius"
+        "security surface"
       ],
       "usage": {
-        "input_tokens": 7005,
-        "output_tokens": 303
+        "input_tokens": 5937,
+        "output_tokens": 302
       },
-      "latency_ms": 113,
+      "latency_ms": 59,
       "questions": {
         "blast_radius": {
           "label": "blast radius",
@@ -4338,8 +4338,8 @@
             "type": "score",
             "noul": 0,
             "choice": "",
-            "score": 1.25,
-            "confidence": 0.62,
+            "score": 1.96,
+            "confidence": 0.94,
             "legend": {
               "0": "Confined to one file, or to documentation",
               "1": "Confined to one module or feature area",
@@ -4347,12 +4347,12 @@
             },
             "probabilities": {
               "0": 0,
-              "1": 0.75,
-              "2": 0.25
+              "1": 0.04,
+              "2": 0.96
             }
           },
-          "credit": 0.625,
-          "adds_to_load": 0.0938
+          "credit": 0.98,
+          "adds_to_load": 0.147
         },
         "breaking_change": {
           "label": "breaking change",
@@ -4361,15 +4361,15 @@
           "inverted": false,
           "returned": {
             "type": "noul",
-            "noul": 0.44,
+            "noul": 0.68,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.44,
-          "adds_to_load": 0.0484
+          "credit": 0.68,
+          "adds_to_load": 0.0748
         },
         "change_kind": {
           "label": "change kind",
@@ -4379,16 +4379,16 @@
           "returned": {
             "type": "choice",
             "noul": 0,
-            "choice": "bugfix",
+            "choice": "feature",
             "score": 0,
-            "confidence": 0.89,
+            "confidence": 0.56,
             "legend": null,
             "probabilities": {
-              "bugfix": 0.91,
+              "bugfix": 0.38,
               "config": 0,
               "dependency": 0,
               "docs": 0,
-              "feature": 0.09,
+              "feature": 0.62,
               "refactor": 0,
               "tests": 0
             }
@@ -4447,8 +4447,8 @@
             "type": "score",
             "noul": 0,
             "choice": "",
-            "score": 1.85,
-            "confidence": 0.79,
+            "score": 1.99,
+            "confidence": 0.98,
             "legend": {
               "0": "None: the same edit repeated, or a value changed",
               "1": "Local choices inside one function or file",
@@ -4456,12 +4456,12 @@
             },
             "probabilities": {
               "0": 0,
-              "1": 0.14,
-              "2": 0.86
+              "1": 0.01,
+              "2": 0.99
             }
           },
-          "credit": 0.925,
-          "adds_to_load": 0.1295
+          "credit": 0.995,
+          "adds_to_load": 0.1393
         },
         "has_tests": {
           "label": "has tests",
@@ -4487,15 +4487,563 @@
           "inverted": false,
           "returned": {
             "type": "noul",
-            "noul": 0.71,
+            "noul": 0.05,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.71,
-          "adds_to_load": 0.0568
+          "credit": 0.05,
+          "adds_to_load": 0.004
+        },
+        "mechanical": {
+          "label": "mechanical",
+          "type": "noul",
+          "weight": 0.12,
+          "inverted": true,
+          "returned": {
+            "type": "noul",
+            "noul": 0.37,
+            "choice": "",
+            "score": 0,
+            "confidence": 0,
+            "legend": null,
+            "probabilities": null
+          },
+          "credit": 0.63,
+          "adds_to_load": 0.0756
+        },
+        "review_focus": {
+          "label": "review focus",
+          "type": "choice",
+          "weight": null,
+          "inverted": false,
+          "returned": {
+            "type": "choice",
+            "noul": 0,
+            "choice": "security",
+            "score": 0,
+            "confidence": 0.51,
+            "legend": null,
+            "probabilities": {
+              "compatibility": 0.06,
+              "correctness": 0.28,
+              "deployment": 0,
+              "readability": 0,
+              "security": 0.59,
+              "tests": 0.07
+            }
+          },
+          "credit": null,
+          "adds_to_load": null
+        },
+        "scope_creep": {
+          "label": "scope creep",
+          "type": "noul",
+          "weight": 0.09,
+          "inverted": false,
+          "returned": {
+            "type": "noul",
+            "noul": 0.31,
+            "choice": "",
+            "score": 0,
+            "confidence": 0,
+            "legend": null,
+            "probabilities": null
+          },
+          "credit": 0.31,
+          "adds_to_load": 0.0279
+        },
+        "security_surface": {
+          "label": "security surface",
+          "type": "noul",
+          "weight": 0.15,
+          "inverted": false,
+          "returned": {
+            "type": "noul",
+            "noul": 0.77,
+            "choice": "",
+            "score": 0,
+            "confidence": 0,
+            "legend": null,
+            "probabilities": null
+          },
+          "credit": 0.77,
+          "adds_to_load": 0.1155
+        }
+      }
+    },
+    {
+      "number": 2199,
+      "title": "fix(skills): list companion files in every subdirectory",
+      "url": "https://github.com/agentic-community/mcp-gateway-registry/pull/2199",
+      "author": "rwarrot",
+      "changed_files": 7,
+      "additions": 294,
+      "deletions": 56,
+      "review_load": 0.5818,
+      "consequence": 0.81,
+      "consequence_from": "security surface",
+      "route": "human-required",
+      "route_decided_by": "consequence",
+      "downgrade": "evidence that security surface is covered, a test or a reviewer who owns it",
+      "tier": "medium",
+      "size_floor": "low",
+      "raised_by_size": false,
+      "diff_coverage": 1,
+      "drivers": [
+        "design decisions",
+        "blast radius",
+        "security surface"
+      ],
+      "usage": {
+        "input_tokens": 8258,
+        "output_tokens": 305
+      },
+      "latency_ms": 70,
+      "questions": {
+        "blast_radius": {
+          "label": "blast radius",
+          "type": "score",
+          "weight": 0.15,
+          "inverted": false,
+          "returned": {
+            "type": "score",
+            "noul": 0,
+            "choice": "",
+            "score": 1.77,
+            "confidence": 0.66,
+            "legend": {
+              "0": "Confined to one file, or to documentation",
+              "1": "Confined to one module or feature area",
+              "2": "Reaches shared code paths that many callers depend on"
+            },
+            "probabilities": {
+              "0": 0,
+              "1": 0.23,
+              "2": 0.77
+            }
+          },
+          "credit": 0.885,
+          "adds_to_load": 0.1328
+        },
+        "breaking_change": {
+          "label": "breaking change",
+          "type": "noul",
+          "weight": 0.11,
+          "inverted": false,
+          "returned": {
+            "type": "noul",
+            "noul": 0.6,
+            "choice": "",
+            "score": 0,
+            "confidence": 0,
+            "legend": null,
+            "probabilities": null
+          },
+          "credit": 0.6,
+          "adds_to_load": 0.066
+        },
+        "change_kind": {
+          "label": "change kind",
+          "type": "choice",
+          "weight": null,
+          "inverted": false,
+          "returned": {
+            "type": "choice",
+            "noul": 0,
+            "choice": "bugfix",
+            "score": 0,
+            "confidence": 0.82,
+            "legend": null,
+            "probabilities": {
+              "bugfix": 0.85,
+              "config": 0,
+              "dependency": 0,
+              "docs": 0,
+              "feature": 0.15,
+              "refactor": 0,
+              "tests": 0
+            }
+          },
+          "credit": null,
+          "adds_to_load": null
+        },
+        "comment_awaits_author": {
+          "label": "comment awaits author",
+          "type": "noul",
+          "weight": null,
+          "inverted": false,
+          "returned": {
+            "type": "noul",
+            "noul": 0.09,
+            "choice": "",
+            "score": 0,
+            "confidence": 0,
+            "legend": null,
+            "probabilities": null
+          },
+          "credit": null,
+          "adds_to_load": null
+        },
+        "description_quality": {
+          "label": "description quality",
+          "type": "score",
+          "weight": 0.08,
+          "inverted": true,
+          "returned": {
+            "type": "score",
+            "noul": 0,
+            "choice": "",
+            "score": 1.89,
+            "confidence": 0.84,
+            "legend": {
+              "0": "Empty, or says nothing about what changed",
+              "1": "Names what changed",
+              "2": "Explains what changed, why, and how the author verified it"
+            },
+            "probabilities": {
+              "0": 0,
+              "1": 0.11,
+              "2": 0.89
+            }
+          },
+          "credit": 0.055,
+          "adds_to_load": 0.0044
+        },
+        "design_decisions": {
+          "label": "design decisions",
+          "type": "score",
+          "weight": 0.14,
+          "inverted": false,
+          "returned": {
+            "type": "score",
+            "noul": 0,
+            "choice": "",
+            "score": 1.96,
+            "confidence": 0.96,
+            "legend": {
+              "0": "None: the same edit repeated, or a value changed",
+              "1": "Local choices inside one function or file",
+              "2": "New abstractions, interfaces, or control flow"
+            },
+            "probabilities": {
+              "0": 0,
+              "1": 0.03,
+              "2": 0.97
+            }
+          },
+          "credit": 0.98,
+          "adds_to_load": 0.1372
+        },
+        "has_tests": {
+          "label": "has tests",
+          "type": "noul",
+          "weight": 0.08,
+          "inverted": true,
+          "returned": {
+            "type": "noul",
+            "noul": 0.97,
+            "choice": "",
+            "score": 0,
+            "confidence": 0,
+            "legend": null,
+            "probabilities": null
+          },
+          "credit": 0.03,
+          "adds_to_load": 0.0024
+        },
+        "infra_surface": {
+          "label": "infra surface",
+          "type": "noul",
+          "weight": 0.08,
+          "inverted": false,
+          "returned": {
+            "type": "noul",
+            "noul": 0.04,
+            "choice": "",
+            "score": 0,
+            "confidence": 0,
+            "legend": null,
+            "probabilities": null
+          },
+          "credit": 0.04,
+          "adds_to_load": 0.0032
+        },
+        "mechanical": {
+          "label": "mechanical",
+          "type": "noul",
+          "weight": 0.12,
+          "inverted": true,
+          "returned": {
+            "type": "noul",
+            "noul": 0.28,
+            "choice": "",
+            "score": 0,
+            "confidence": 0,
+            "legend": null,
+            "probabilities": null
+          },
+          "credit": 0.72,
+          "adds_to_load": 0.0864
+        },
+        "review_focus": {
+          "label": "review focus",
+          "type": "choice",
+          "weight": null,
+          "inverted": false,
+          "returned": {
+            "type": "choice",
+            "noul": 0,
+            "choice": "correctness",
+            "score": 0,
+            "confidence": 0.78,
+            "legend": null,
+            "probabilities": {
+              "compatibility": 0.05,
+              "correctness": 0.82,
+              "deployment": 0,
+              "readability": 0,
+              "security": 0.02,
+              "tests": 0.11
+            }
+          },
+          "credit": null,
+          "adds_to_load": null
+        },
+        "scope_creep": {
+          "label": "scope creep",
+          "type": "noul",
+          "weight": 0.09,
+          "inverted": false,
+          "returned": {
+            "type": "noul",
+            "noul": 0.31,
+            "choice": "",
+            "score": 0,
+            "confidence": 0,
+            "legend": null,
+            "probabilities": null
+          },
+          "credit": 0.31,
+          "adds_to_load": 0.0279
+        },
+        "security_surface": {
+          "label": "security surface",
+          "type": "noul",
+          "weight": 0.15,
+          "inverted": false,
+          "returned": {
+            "type": "noul",
+            "noul": 0.81,
+            "choice": "",
+            "score": 0,
+            "confidence": 0,
+            "legend": null,
+            "probabilities": null
+          },
+          "credit": 0.81,
+          "adds_to_load": 0.1215
+        }
+      }
+    },
+    {
+      "number": 2164,
+      "title": "fix(mcpgw): add the IDE OAuth client id to the connect command",
+      "url": "https://github.com/agentic-community/mcp-gateway-registry/pull/2164",
+      "author": "BenWolstencroft",
+      "changed_files": 9,
+      "additions": 240,
+      "deletions": 4,
+      "review_load": 0.5791,
+      "consequence": 0.97,
+      "consequence_from": "security surface",
+      "route": "human-required",
+      "route_decided_by": "consequence",
+      "downgrade": "evidence that security surface is covered, a test or a reviewer who owns it",
+      "tier": "medium",
+      "size_floor": "low",
+      "raised_by_size": false,
+      "diff_coverage": 1,
+      "drivers": [
+        "security surface",
+        "design decisions",
+        "blast radius"
+      ],
+      "usage": {
+        "input_tokens": 7005,
+        "output_tokens": 303
+      },
+      "latency_ms": 63,
+      "questions": {
+        "blast_radius": {
+          "label": "blast radius",
+          "type": "score",
+          "weight": 0.15,
+          "inverted": false,
+          "returned": {
+            "type": "score",
+            "noul": 0,
+            "choice": "",
+            "score": 1.24,
+            "confidence": 0.64,
+            "legend": {
+              "0": "Confined to one file, or to documentation",
+              "1": "Confined to one module or feature area",
+              "2": "Reaches shared code paths that many callers depend on"
+            },
+            "probabilities": {
+              "0": 0,
+              "1": 0.76,
+              "2": 0.24
+            }
+          },
+          "credit": 0.62,
+          "adds_to_load": 0.093
+        },
+        "breaking_change": {
+          "label": "breaking change",
+          "type": "noul",
+          "weight": 0.11,
+          "inverted": false,
+          "returned": {
+            "type": "noul",
+            "noul": 0.47,
+            "choice": "",
+            "score": 0,
+            "confidence": 0,
+            "legend": null,
+            "probabilities": null
+          },
+          "credit": 0.47,
+          "adds_to_load": 0.0517
+        },
+        "change_kind": {
+          "label": "change kind",
+          "type": "choice",
+          "weight": null,
+          "inverted": false,
+          "returned": {
+            "type": "choice",
+            "noul": 0,
+            "choice": "bugfix",
+            "score": 0,
+            "confidence": 0.93,
+            "legend": null,
+            "probabilities": {
+              "bugfix": 0.94,
+              "config": 0,
+              "dependency": 0,
+              "docs": 0,
+              "feature": 0.06,
+              "refactor": 0,
+              "tests": 0
+            }
+          },
+          "credit": null,
+          "adds_to_load": null
+        },
+        "comment_awaits_author": {
+          "label": "comment awaits author",
+          "type": "noul",
+          "weight": null,
+          "inverted": false,
+          "returned": {
+            "type": "noul",
+            "noul": 0.1,
+            "choice": "",
+            "score": 0,
+            "confidence": 0,
+            "legend": null,
+            "probabilities": null
+          },
+          "credit": null,
+          "adds_to_load": null
+        },
+        "description_quality": {
+          "label": "description quality",
+          "type": "score",
+          "weight": 0.08,
+          "inverted": true,
+          "returned": {
+            "type": "score",
+            "noul": 0,
+            "choice": "",
+            "score": 2,
+            "confidence": 1,
+            "legend": {
+              "0": "Empty, or says nothing about what changed",
+              "1": "Names what changed",
+              "2": "Explains what changed, why, and how the author verified it"
+            },
+            "probabilities": {
+              "0": 0,
+              "1": 0,
+              "2": 1
+            }
+          },
+          "credit": 0,
+          "adds_to_load": 0
+        },
+        "design_decisions": {
+          "label": "design decisions",
+          "type": "score",
+          "weight": 0.14,
+          "inverted": false,
+          "returned": {
+            "type": "score",
+            "noul": 0,
+            "choice": "",
+            "score": 1.84,
+            "confidence": 0.76,
+            "legend": {
+              "0": "None: the same edit repeated, or a value changed",
+              "1": "Local choices inside one function or file",
+              "2": "New abstractions, interfaces, or control flow"
+            },
+            "probabilities": {
+              "0": 0,
+              "1": 0.16,
+              "2": 0.84
+            }
+          },
+          "credit": 0.92,
+          "adds_to_load": 0.1288
+        },
+        "has_tests": {
+          "label": "has tests",
+          "type": "noul",
+          "weight": 0.08,
+          "inverted": true,
+          "returned": {
+            "type": "noul",
+            "noul": 0.97,
+            "choice": "",
+            "score": 0,
+            "confidence": 0,
+            "legend": null,
+            "probabilities": null
+          },
+          "credit": 0.03,
+          "adds_to_load": 0.0024
+        },
+        "infra_surface": {
+          "label": "infra surface",
+          "type": "noul",
+          "weight": 0.08,
+          "inverted": false,
+          "returned": {
+            "type": "noul",
+            "noul": 0.73,
+            "choice": "",
+            "score": 0,
+            "confidence": 0,
+            "legend": null,
+            "probabilities": null
+          },
+          "credit": 0.73,
+          "adds_to_load": 0.0584
         },
         "mechanical": {
           "label": "mechanical",
@@ -4524,15 +5072,15 @@
             "noul": 0,
             "choice": "security",
             "score": 0,
-            "confidence": 0.57,
+            "confidence": 0.66,
             "legend": null,
             "probabilities": {
               "compatibility": 0.02,
-              "correctness": 0.26,
+              "correctness": 0.2,
               "deployment": 0,
               "readability": 0,
-              "security": 0.64,
-              "tests": 0.08
+              "security": 0.72,
+              "tests": 0.06
             }
           },
           "credit": null,
@@ -4545,15 +5093,15 @@
           "inverted": false,
           "returned": {
             "type": "noul",
-            "noul": 0.12,
+            "noul": 0.13,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.12,
-          "adds_to_load": 0.0108
+          "credit": 0.13,
+          "adds_to_load": 0.0117
         },
         "security_surface": {
           "label": "security surface",
@@ -4582,8 +5130,8 @@
       "changed_files": 25,
       "additions": 926,
       "deletions": 53,
-      "review_load": 0.574,
-      "consequence": 0.99,
+      "review_load": 0.5724,
+      "consequence": 0.98,
       "consequence_from": "blast radius",
       "route": "human-required",
       "route_decided_by": "consequence",
@@ -4595,13 +5143,13 @@
       "drivers": [
         "blast radius",
         "design decisions",
-        "infra surface"
+        "breaking change"
       ],
       "usage": {
         "input_tokens": 8829,
         "output_tokens": 304
       },
-      "latency_ms": 224,
+      "latency_ms": 71,
       "questions": {
         "blast_radius": {
           "label": "blast radius",
@@ -4612,8 +5160,8 @@
             "type": "score",
             "noul": 0,
             "choice": "",
-            "score": 1.99,
-            "confidence": 0.98,
+            "score": 1.98,
+            "confidence": 0.97,
             "legend": {
               "0": "Confined to one file, or to documentation",
               "1": "Confined to one module or feature area",
@@ -4621,12 +5169,12 @@
             },
             "probabilities": {
               "0": 0,
-              "1": 0.01,
-              "2": 0.99
+              "1": 0.02,
+              "2": 0.98
             }
           },
-          "credit": 0.995,
-          "adds_to_load": 0.1493
+          "credit": 0.99,
+          "adds_to_load": 0.1485
         },
         "breaking_change": {
           "label": "breaking change",
@@ -4635,15 +5183,15 @@
           "inverted": false,
           "returned": {
             "type": "noul",
-            "noul": 0.63,
+            "noul": 0.66,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.63,
-          "adds_to_load": 0.0693
+          "credit": 0.66,
+          "adds_to_load": 0.0726
         },
         "change_kind": {
           "label": "change kind",
@@ -4744,15 +5292,15 @@
           "inverted": true,
           "returned": {
             "type": "noul",
-            "noul": 0.97,
+            "noul": 0.96,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.03,
-          "adds_to_load": 0.0024
+          "credit": 0.04,
+          "adds_to_load": 0.0032
         },
         "infra_surface": {
           "label": "infra surface",
@@ -4761,15 +5309,15 @@
           "inverted": false,
           "returned": {
             "type": "noul",
-            "noul": 0.92,
+            "noul": 0.9,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.92,
-          "adds_to_load": 0.0736
+          "credit": 0.9,
+          "adds_to_load": 0.072
         },
         "mechanical": {
           "label": "mechanical",
@@ -4778,15 +5326,15 @@
           "inverted": true,
           "returned": {
             "type": "noul",
-            "noul": 0.46,
+            "noul": 0.47,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.54,
-          "adds_to_load": 0.0648
+          "credit": 0.53,
+          "adds_to_load": 0.0636
         },
         "review_focus": {
           "label": "review focus",
@@ -4819,15 +5367,15 @@
           "inverted": false,
           "returned": {
             "type": "noul",
-            "noul": 0.37,
+            "noul": 0.33,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.37,
-          "adds_to_load": 0.0333
+          "credit": 0.33,
+          "adds_to_load": 0.0297
         },
         "security_surface": {
           "label": "security surface",
@@ -4836,15 +5384,15 @@
           "inverted": false,
           "returned": {
             "type": "noul",
-            "noul": 0.28,
+            "noul": 0.29,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.28,
-          "adds_to_load": 0.042
+          "credit": 0.29,
+          "adds_to_load": 0.0435
         }
       }
     },
@@ -4856,7 +5404,7 @@
       "changed_files": 5,
       "additions": 102,
       "deletions": 19,
-      "review_load": 0.5682,
+      "review_load": 0.5656,
       "consequence": 0.95,
       "consequence_from": "security surface",
       "route": "human-required",
@@ -4875,7 +5423,7 @@
         "input_tokens": 4335,
         "output_tokens": 305
       },
-      "latency_ms": 90,
+      "latency_ms": 52,
       "questions": {
         "blast_radius": {
           "label": "blast radius",
@@ -4909,563 +5457,15 @@
           "inverted": false,
           "returned": {
             "type": "noul",
-            "noul": 0.41,
+            "noul": 0.37,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.41,
-          "adds_to_load": 0.0451
-        },
-        "change_kind": {
-          "label": "change kind",
-          "type": "choice",
-          "weight": null,
-          "inverted": false,
-          "returned": {
-            "type": "choice",
-            "noul": 0,
-            "choice": "bugfix",
-            "score": 0,
-            "confidence": 1,
-            "legend": null,
-            "probabilities": {
-              "bugfix": 1,
-              "config": 0,
-              "dependency": 0,
-              "docs": 0,
-              "feature": 0,
-              "refactor": 0,
-              "tests": 0
-            }
-          },
-          "credit": null,
-          "adds_to_load": null
-        },
-        "comment_awaits_author": {
-          "label": "comment awaits author",
-          "type": "noul",
-          "weight": null,
-          "inverted": false,
-          "returned": {
-            "type": "noul",
-            "noul": 0.09,
-            "choice": "",
-            "score": 0,
-            "confidence": 0,
-            "legend": null,
-            "probabilities": null
-          },
-          "credit": null,
-          "adds_to_load": null
-        },
-        "description_quality": {
-          "label": "description quality",
-          "type": "score",
-          "weight": 0.08,
-          "inverted": true,
-          "returned": {
-            "type": "score",
-            "noul": 0,
-            "choice": "",
-            "score": 2,
-            "confidence": 1,
-            "legend": {
-              "0": "Empty, or says nothing about what changed",
-              "1": "Names what changed",
-              "2": "Explains what changed, why, and how the author verified it"
-            },
-            "probabilities": {
-              "0": 0,
-              "1": 0,
-              "2": 1
-            }
-          },
-          "credit": 0,
-          "adds_to_load": 0
-        },
-        "design_decisions": {
-          "label": "design decisions",
-          "type": "score",
-          "weight": 0.14,
-          "inverted": false,
-          "returned": {
-            "type": "score",
-            "noul": 0,
-            "choice": "",
-            "score": 1.78,
-            "confidence": 0.68,
-            "legend": {
-              "0": "None: the same edit repeated, or a value changed",
-              "1": "Local choices inside one function or file",
-              "2": "New abstractions, interfaces, or control flow"
-            },
-            "probabilities": {
-              "0": 0.01,
-              "1": 0.19,
-              "2": 0.8
-            }
-          },
-          "credit": 0.89,
-          "adds_to_load": 0.1246
-        },
-        "has_tests": {
-          "label": "has tests",
-          "type": "noul",
-          "weight": 0.08,
-          "inverted": true,
-          "returned": {
-            "type": "noul",
-            "noul": 0.98,
-            "choice": "",
-            "score": 0,
-            "confidence": 0,
-            "legend": null,
-            "probabilities": null
-          },
-          "credit": 0.02,
-          "adds_to_load": 0.0016
-        },
-        "infra_surface": {
-          "label": "infra surface",
-          "type": "noul",
-          "weight": 0.08,
-          "inverted": false,
-          "returned": {
-            "type": "noul",
-            "noul": 0.24,
-            "choice": "",
-            "score": 0,
-            "confidence": 0,
-            "legend": null,
-            "probabilities": null
-          },
-          "credit": 0.24,
-          "adds_to_load": 0.0192
-        },
-        "mechanical": {
-          "label": "mechanical",
-          "type": "noul",
-          "weight": 0.12,
-          "inverted": true,
-          "returned": {
-            "type": "noul",
-            "noul": 0.35,
-            "choice": "",
-            "score": 0,
-            "confidence": 0,
-            "legend": null,
-            "probabilities": null
-          },
-          "credit": 0.65,
-          "adds_to_load": 0.078
-        },
-        "review_focus": {
-          "label": "review focus",
-          "type": "choice",
-          "weight": null,
-          "inverted": false,
-          "returned": {
-            "type": "choice",
-            "noul": 0,
-            "choice": "correctness",
-            "score": 0,
-            "confidence": 0.57,
-            "legend": null,
-            "probabilities": {
-              "compatibility": 0.04,
-              "correctness": 0.64,
-              "deployment": 0,
-              "readability": 0,
-              "security": 0.02,
-              "tests": 0.3
-            }
-          },
-          "credit": null,
-          "adds_to_load": null
-        },
-        "scope_creep": {
-          "label": "scope creep",
-          "type": "noul",
-          "weight": 0.09,
-          "inverted": false,
-          "returned": {
-            "type": "noul",
-            "noul": 0.13,
-            "choice": "",
-            "score": 0,
-            "confidence": 0,
-            "legend": null,
-            "probabilities": null
-          },
-          "credit": 0.13,
-          "adds_to_load": 0.0117
-        },
-        "security_surface": {
-          "label": "security surface",
-          "type": "noul",
-          "weight": 0.15,
-          "inverted": false,
-          "returned": {
-            "type": "noul",
-            "noul": 0.95,
-            "choice": "",
-            "score": 0,
-            "confidence": 0,
-            "legend": null,
-            "probabilities": null
-          },
-          "credit": 0.95,
-          "adds_to_load": 0.1425
-        }
-      }
-    },
-    {
-      "number": 2199,
-      "title": "fix(skills): list companion files in every subdirectory",
-      "url": "https://github.com/agentic-community/mcp-gateway-registry/pull/2199",
-      "author": "rwarrot",
-      "changed_files": 7,
-      "additions": 294,
-      "deletions": 56,
-      "review_load": 0.5596,
-      "consequence": 0.79,
-      "consequence_from": "security surface",
-      "route": "human-required",
-      "route_decided_by": "consequence",
-      "downgrade": "evidence that security surface is covered, a test or a reviewer who owns it",
-      "tier": "medium",
-      "size_floor": "low",
-      "raised_by_size": false,
-      "diff_coverage": 1,
-      "drivers": [
-        "design decisions",
-        "blast radius",
-        "security surface"
-      ],
-      "usage": {
-        "input_tokens": 8258,
-        "output_tokens": 305
-      },
-      "latency_ms": 126,
-      "questions": {
-        "blast_radius": {
-          "label": "blast radius",
-          "type": "score",
-          "weight": 0.15,
-          "inverted": false,
-          "returned": {
-            "type": "score",
-            "noul": 0,
-            "choice": "",
-            "score": 1.66,
-            "confidence": 0.49,
-            "legend": {
-              "0": "Confined to one file, or to documentation",
-              "1": "Confined to one module or feature area",
-              "2": "Reaches shared code paths that many callers depend on"
-            },
-            "probabilities": {
-              "0": 0,
-              "1": 0.34,
-              "2": 0.66
-            }
-          },
-          "credit": 0.83,
-          "adds_to_load": 0.1245
-        },
-        "breaking_change": {
-          "label": "breaking change",
-          "type": "noul",
-          "weight": 0.11,
-          "inverted": false,
-          "returned": {
-            "type": "noul",
-            "noul": 0.56,
-            "choice": "",
-            "score": 0,
-            "confidence": 0,
-            "legend": null,
-            "probabilities": null
-          },
-          "credit": 0.56,
-          "adds_to_load": 0.0616
-        },
-        "change_kind": {
-          "label": "change kind",
-          "type": "choice",
-          "weight": null,
-          "inverted": false,
-          "returned": {
-            "type": "choice",
-            "noul": 0,
-            "choice": "bugfix",
-            "score": 0,
-            "confidence": 0.86,
-            "legend": null,
-            "probabilities": {
-              "bugfix": 0.88,
-              "config": 0,
-              "dependency": 0,
-              "docs": 0,
-              "feature": 0.12,
-              "refactor": 0,
-              "tests": 0
-            }
-          },
-          "credit": null,
-          "adds_to_load": null
-        },
-        "comment_awaits_author": {
-          "label": "comment awaits author",
-          "type": "noul",
-          "weight": null,
-          "inverted": false,
-          "returned": {
-            "type": "noul",
-            "noul": 0.09,
-            "choice": "",
-            "score": 0,
-            "confidence": 0,
-            "legend": null,
-            "probabilities": null
-          },
-          "credit": null,
-          "adds_to_load": null
-        },
-        "description_quality": {
-          "label": "description quality",
-          "type": "score",
-          "weight": 0.08,
-          "inverted": true,
-          "returned": {
-            "type": "score",
-            "noul": 0,
-            "choice": "",
-            "score": 1.89,
-            "confidence": 0.84,
-            "legend": {
-              "0": "Empty, or says nothing about what changed",
-              "1": "Names what changed",
-              "2": "Explains what changed, why, and how the author verified it"
-            },
-            "probabilities": {
-              "0": 0,
-              "1": 0.11,
-              "2": 0.89
-            }
-          },
-          "credit": 0.055,
-          "adds_to_load": 0.0044
-        },
-        "design_decisions": {
-          "label": "design decisions",
-          "type": "score",
-          "weight": 0.14,
-          "inverted": false,
-          "returned": {
-            "type": "score",
-            "noul": 0,
-            "choice": "",
-            "score": 1.95,
-            "confidence": 0.94,
-            "legend": {
-              "0": "None: the same edit repeated, or a value changed",
-              "1": "Local choices inside one function or file",
-              "2": "New abstractions, interfaces, or control flow"
-            },
-            "probabilities": {
-              "0": 0,
-              "1": 0.04,
-              "2": 0.96
-            }
-          },
-          "credit": 0.975,
-          "adds_to_load": 0.1365
-        },
-        "has_tests": {
-          "label": "has tests",
-          "type": "noul",
-          "weight": 0.08,
-          "inverted": true,
-          "returned": {
-            "type": "noul",
-            "noul": 0.98,
-            "choice": "",
-            "score": 0,
-            "confidence": 0,
-            "legend": null,
-            "probabilities": null
-          },
-          "credit": 0.02,
-          "adds_to_load": 0.0016
-        },
-        "infra_surface": {
-          "label": "infra surface",
-          "type": "noul",
-          "weight": 0.08,
-          "inverted": false,
-          "returned": {
-            "type": "noul",
-            "noul": 0.03,
-            "choice": "",
-            "score": 0,
-            "confidence": 0,
-            "legend": null,
-            "probabilities": null
-          },
-          "credit": 0.03,
-          "adds_to_load": 0.0024
-        },
-        "mechanical": {
-          "label": "mechanical",
-          "type": "noul",
-          "weight": 0.12,
-          "inverted": true,
-          "returned": {
-            "type": "noul",
-            "noul": 0.33,
-            "choice": "",
-            "score": 0,
-            "confidence": 0,
-            "legend": null,
-            "probabilities": null
-          },
-          "credit": 0.67,
-          "adds_to_load": 0.0804
-        },
-        "review_focus": {
-          "label": "review focus",
-          "type": "choice",
-          "weight": null,
-          "inverted": false,
-          "returned": {
-            "type": "choice",
-            "noul": 0,
-            "choice": "correctness",
-            "score": 0,
-            "confidence": 0.78,
-            "legend": null,
-            "probabilities": {
-              "compatibility": 0.05,
-              "correctness": 0.82,
-              "deployment": 0,
-              "readability": 0,
-              "security": 0.02,
-              "tests": 0.11
-            }
-          },
-          "credit": null,
-          "adds_to_load": null
-        },
-        "scope_creep": {
-          "label": "scope creep",
-          "type": "noul",
-          "weight": 0.09,
-          "inverted": false,
-          "returned": {
-            "type": "noul",
-            "noul": 0.33,
-            "choice": "",
-            "score": 0,
-            "confidence": 0,
-            "legend": null,
-            "probabilities": null
-          },
-          "credit": 0.33,
-          "adds_to_load": 0.0297
-        },
-        "security_surface": {
-          "label": "security surface",
-          "type": "noul",
-          "weight": 0.15,
-          "inverted": false,
-          "returned": {
-            "type": "noul",
-            "noul": 0.79,
-            "choice": "",
-            "score": 0,
-            "confidence": 0,
-            "legend": null,
-            "probabilities": null
-          },
-          "credit": 0.79,
-          "adds_to_load": 0.1185
-        }
-      }
-    },
-    {
-      "number": 2216,
-      "title": "fix(servers): merge PATCH metadata and validate the result (#2180)",
-      "url": "https://github.com/agentic-community/mcp-gateway-registry/pull/2216",
-      "author": "bdprk",
-      "changed_files": 5,
-      "additions": 86,
-      "deletions": 6,
-      "review_load": 0.5201,
-      "consequence": 0.92,
-      "consequence_from": "security surface",
-      "route": "human-required",
-      "route_decided_by": "consequence",
-      "downgrade": "evidence that security surface is covered, a test or a reviewer who owns it",
-      "tier": "medium",
-      "size_floor": "low",
-      "raised_by_size": false,
-      "diff_coverage": 1,
-      "drivers": [
-        "security surface",
-        "design decisions",
-        "mechanical"
-      ],
-      "usage": {
-        "input_tokens": 4267,
-        "output_tokens": 305
-      },
-      "latency_ms": 100,
-      "questions": {
-        "blast_radius": {
-          "label": "blast radius",
-          "type": "score",
-          "weight": 0.15,
-          "inverted": false,
-          "returned": {
-            "type": "score",
-            "noul": 0,
-            "choice": "",
-            "score": 1.05,
-            "confidence": 0.92,
-            "legend": {
-              "0": "Confined to one file, or to documentation",
-              "1": "Confined to one module or feature area",
-              "2": "Reaches shared code paths that many callers depend on"
-            },
-            "probabilities": {
-              "0": 0,
-              "1": 0.95,
-              "2": 0.05
-            }
-          },
-          "credit": 0.525,
-          "adds_to_load": 0.0788
-        },
-        "breaking_change": {
-          "label": "breaking change",
-          "type": "noul",
-          "weight": 0.11,
-          "inverted": false,
-          "returned": {
-            "type": "noul",
-            "noul": 0.73,
-            "choice": "",
-            "score": 0,
-            "confidence": 0,
-            "legend": null,
-            "probabilities": null
-          },
-          "credit": 0.73,
-          "adds_to_load": 0.0803
+          "credit": 0.37,
+          "adds_to_load": 0.0407
         },
         "change_kind": {
           "label": "change kind",
@@ -5543,8 +5543,8 @@
             "type": "score",
             "noul": 0,
             "choice": "",
-            "score": 1.72,
-            "confidence": 0.56,
+            "score": 1.79,
+            "confidence": 0.68,
             "legend": {
               "0": "None: the same edit repeated, or a value changed",
               "1": "Local choices inside one function or file",
@@ -5552,12 +5552,286 @@
             },
             "probabilities": {
               "0": 0.01,
-              "1": 0.27,
-              "2": 0.72
+              "1": 0.19,
+              "2": 0.8
             }
           },
-          "credit": 0.86,
-          "adds_to_load": 0.1204
+          "credit": 0.895,
+          "adds_to_load": 0.1253
+        },
+        "has_tests": {
+          "label": "has tests",
+          "type": "noul",
+          "weight": 0.08,
+          "inverted": true,
+          "returned": {
+            "type": "noul",
+            "noul": 0.98,
+            "choice": "",
+            "score": 0,
+            "confidence": 0,
+            "legend": null,
+            "probabilities": null
+          },
+          "credit": 0.02,
+          "adds_to_load": 0.0016
+        },
+        "infra_surface": {
+          "label": "infra surface",
+          "type": "noul",
+          "weight": 0.08,
+          "inverted": false,
+          "returned": {
+            "type": "noul",
+            "noul": 0.25,
+            "choice": "",
+            "score": 0,
+            "confidence": 0,
+            "legend": null,
+            "probabilities": null
+          },
+          "credit": 0.25,
+          "adds_to_load": 0.02
+        },
+        "mechanical": {
+          "label": "mechanical",
+          "type": "noul",
+          "weight": 0.12,
+          "inverted": true,
+          "returned": {
+            "type": "noul",
+            "noul": 0.34,
+            "choice": "",
+            "score": 0,
+            "confidence": 0,
+            "legend": null,
+            "probabilities": null
+          },
+          "credit": 0.66,
+          "adds_to_load": 0.0792
+        },
+        "review_focus": {
+          "label": "review focus",
+          "type": "choice",
+          "weight": null,
+          "inverted": false,
+          "returned": {
+            "type": "choice",
+            "noul": 0,
+            "choice": "correctness",
+            "score": 0,
+            "confidence": 0.59,
+            "legend": null,
+            "probabilities": {
+              "compatibility": 0.04,
+              "correctness": 0.66,
+              "deployment": 0,
+              "readability": 0,
+              "security": 0.02,
+              "tests": 0.28
+            }
+          },
+          "credit": null,
+          "adds_to_load": null
+        },
+        "scope_creep": {
+          "label": "scope creep",
+          "type": "noul",
+          "weight": 0.09,
+          "inverted": false,
+          "returned": {
+            "type": "noul",
+            "noul": 0.12,
+            "choice": "",
+            "score": 0,
+            "confidence": 0,
+            "legend": null,
+            "probabilities": null
+          },
+          "credit": 0.12,
+          "adds_to_load": 0.0108
+        },
+        "security_surface": {
+          "label": "security surface",
+          "type": "noul",
+          "weight": 0.15,
+          "inverted": false,
+          "returned": {
+            "type": "noul",
+            "noul": 0.95,
+            "choice": "",
+            "score": 0,
+            "confidence": 0,
+            "legend": null,
+            "probabilities": null
+          },
+          "credit": 0.95,
+          "adds_to_load": 0.1425
+        }
+      }
+    },
+    {
+      "number": 2216,
+      "title": "fix(servers): merge PATCH metadata and validate the result (#2180)",
+      "url": "https://github.com/agentic-community/mcp-gateway-registry/pull/2216",
+      "author": "bdprk",
+      "changed_files": 5,
+      "additions": 86,
+      "deletions": 6,
+      "review_load": 0.5225,
+      "consequence": 0.92,
+      "consequence_from": "security surface",
+      "route": "human-required",
+      "route_decided_by": "consequence",
+      "downgrade": "evidence that security surface is covered, a test or a reviewer who owns it",
+      "tier": "medium",
+      "size_floor": "low",
+      "raised_by_size": false,
+      "diff_coverage": 1,
+      "drivers": [
+        "security surface",
+        "design decisions",
+        "mechanical"
+      ],
+      "usage": {
+        "input_tokens": 4267,
+        "output_tokens": 305
+      },
+      "latency_ms": 48,
+      "questions": {
+        "blast_radius": {
+          "label": "blast radius",
+          "type": "score",
+          "weight": 0.15,
+          "inverted": false,
+          "returned": {
+            "type": "score",
+            "noul": 0,
+            "choice": "",
+            "score": 1.06,
+            "confidence": 0.91,
+            "legend": {
+              "0": "Confined to one file, or to documentation",
+              "1": "Confined to one module or feature area",
+              "2": "Reaches shared code paths that many callers depend on"
+            },
+            "probabilities": {
+              "0": 0,
+              "1": 0.94,
+              "2": 0.06
+            }
+          },
+          "credit": 0.53,
+          "adds_to_load": 0.0795
+        },
+        "breaking_change": {
+          "label": "breaking change",
+          "type": "noul",
+          "weight": 0.11,
+          "inverted": false,
+          "returned": {
+            "type": "noul",
+            "noul": 0.75,
+            "choice": "",
+            "score": 0,
+            "confidence": 0,
+            "legend": null,
+            "probabilities": null
+          },
+          "credit": 0.75,
+          "adds_to_load": 0.0825
+        },
+        "change_kind": {
+          "label": "change kind",
+          "type": "choice",
+          "weight": null,
+          "inverted": false,
+          "returned": {
+            "type": "choice",
+            "noul": 0,
+            "choice": "bugfix",
+            "score": 0,
+            "confidence": 1,
+            "legend": null,
+            "probabilities": {
+              "bugfix": 1,
+              "config": 0,
+              "dependency": 0,
+              "docs": 0,
+              "feature": 0,
+              "refactor": 0,
+              "tests": 0
+            }
+          },
+          "credit": null,
+          "adds_to_load": null
+        },
+        "comment_awaits_author": {
+          "label": "comment awaits author",
+          "type": "noul",
+          "weight": null,
+          "inverted": false,
+          "returned": {
+            "type": "noul",
+            "noul": 0.12,
+            "choice": "",
+            "score": 0,
+            "confidence": 0,
+            "legend": null,
+            "probabilities": null
+          },
+          "credit": null,
+          "adds_to_load": null
+        },
+        "description_quality": {
+          "label": "description quality",
+          "type": "score",
+          "weight": 0.08,
+          "inverted": true,
+          "returned": {
+            "type": "score",
+            "noul": 0,
+            "choice": "",
+            "score": 2,
+            "confidence": 1,
+            "legend": {
+              "0": "Empty, or says nothing about what changed",
+              "1": "Names what changed",
+              "2": "Explains what changed, why, and how the author verified it"
+            },
+            "probabilities": {
+              "0": 0,
+              "1": 0,
+              "2": 1
+            }
+          },
+          "credit": 0,
+          "adds_to_load": 0
+        },
+        "design_decisions": {
+          "label": "design decisions",
+          "type": "score",
+          "weight": 0.14,
+          "inverted": false,
+          "returned": {
+            "type": "score",
+            "noul": 0,
+            "choice": "",
+            "score": 1.73,
+            "confidence": 0.6,
+            "legend": {
+              "0": "None: the same edit repeated, or a value changed",
+              "1": "Local choices inside one function or file",
+              "2": "New abstractions, interfaces, or control flow"
+            },
+            "probabilities": {
+              "0": 0.01,
+              "1": 0.25,
+              "2": 0.74
+            }
+          },
+          "credit": 0.865,
+          "adds_to_load": 0.1211
         },
         "has_tests": {
           "label": "has tests",
@@ -5600,15 +5874,15 @@
           "inverted": true,
           "returned": {
             "type": "noul",
-            "noul": 0.29,
+            "noul": 0.3,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.71,
-          "adds_to_load": 0.0852
+          "credit": 0.7,
+          "adds_to_load": 0.084
         },
         "review_focus": {
           "label": "review focus",
@@ -5620,15 +5894,15 @@
             "noul": 0,
             "choice": "correctness",
             "score": 0,
-            "confidence": 0.78,
+            "confidence": 0.77,
             "legend": null,
             "probabilities": {
               "compatibility": 0.02,
-              "correctness": 0.82,
+              "correctness": 0.81,
               "deployment": 0,
               "readability": 0,
               "security": 0.02,
-              "tests": 0.14
+              "tests": 0.15
             }
           },
           "credit": null,
@@ -5678,8 +5952,8 @@
       "changed_files": 3,
       "additions": 84,
       "deletions": 3,
-      "review_load": 0.464,
-      "consequence": 0.98,
+      "review_load": 0.4641,
+      "consequence": 0.99,
       "consequence_from": "security surface",
       "route": "human-required",
       "route_decided_by": "consequence",
@@ -5697,7 +5971,7 @@
         "input_tokens": 3291,
         "output_tokens": 305
       },
-      "latency_ms": 114,
+      "latency_ms": 46,
       "questions": {
         "blast_radius": {
           "label": "blast radius",
@@ -5709,7 +5983,7 @@
             "noul": 0,
             "choice": "",
             "score": 1.35,
-            "confidence": 0.46,
+            "confidence": 0.48,
             "legend": {
               "0": "Confined to one file, or to documentation",
               "1": "Confined to one module or feature area",
@@ -5717,8 +5991,8 @@
             },
             "probabilities": {
               "0": 0,
-              "1": 0.64,
-              "2": 0.36
+              "1": 0.65,
+              "2": 0.35
             }
           },
           "credit": 0.675,
@@ -5731,15 +6005,15 @@
           "inverted": false,
           "returned": {
             "type": "noul",
-            "noul": 0.34,
+            "noul": 0.32,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.34,
-          "adds_to_load": 0.0374
+          "credit": 0.32,
+          "adds_to_load": 0.0352
         },
         "change_kind": {
           "label": "change kind",
@@ -5751,14 +6025,14 @@
             "noul": 0,
             "choice": "bugfix",
             "score": 0,
-            "confidence": 0.84,
+            "confidence": 0.82,
             "legend": null,
             "probabilities": {
-              "bugfix": 0.86,
+              "bugfix": 0.85,
               "config": 0.07,
               "dependency": 0,
               "docs": 0,
-              "feature": 0.07,
+              "feature": 0.08,
               "refactor": 0,
               "tests": 0
             }
@@ -5817,21 +6091,21 @@
             "type": "score",
             "noul": 0,
             "choice": "",
-            "score": 1.22,
-            "confidence": 0.11,
+            "score": 1.25,
+            "confidence": 0,
             "legend": {
               "0": "None: the same edit repeated, or a value changed",
               "1": "Local choices inside one function or file",
               "2": "New abstractions, interfaces, or control flow"
             },
             "probabilities": {
-              "0": 0.19,
+              "0": 0.17,
               "1": 0.41,
-              "2": 0.4
+              "2": 0.42
             }
           },
-          "credit": 0.61,
-          "adds_to_load": 0.0854
+          "credit": 0.625,
+          "adds_to_load": 0.0875
         },
         "has_tests": {
           "label": "has tests",
@@ -5857,15 +6131,15 @@
           "inverted": false,
           "returned": {
             "type": "noul",
-            "noul": 0.88,
+            "noul": 0.89,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.88,
-          "adds_to_load": 0.0704
+          "credit": 0.89,
+          "adds_to_load": 0.0712
         },
         "mechanical": {
           "label": "mechanical",
@@ -5874,15 +6148,15 @@
           "inverted": true,
           "returned": {
             "type": "noul",
-            "noul": 0.9,
+            "noul": 0.91,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.1,
-          "adds_to_load": 0.012
+          "credit": 0.09,
+          "adds_to_load": 0.0108
         },
         "review_focus": {
           "label": "review focus",
@@ -5894,15 +6168,15 @@
             "noul": 0,
             "choice": "correctness",
             "score": 0,
-            "confidence": 0.53,
+            "confidence": 0.5,
             "legend": null,
             "probabilities": {
               "compatibility": 0.03,
-              "correctness": 0.61,
+              "correctness": 0.58,
               "deployment": 0,
               "readability": 0,
-              "security": 0.06,
-              "tests": 0.3
+              "security": 0.07,
+              "tests": 0.32
             }
           },
           "credit": null,
@@ -5915,15 +6189,15 @@
           "inverted": false,
           "returned": {
             "type": "noul",
-            "noul": 0.09,
+            "noul": 0.08,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.09,
-          "adds_to_load": 0.0081
+          "credit": 0.08,
+          "adds_to_load": 0.0072
         },
         "security_surface": {
           "label": "security surface",
@@ -5932,15 +6206,15 @@
           "inverted": false,
           "returned": {
             "type": "noul",
-            "noul": 0.98,
+            "noul": 0.99,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.98,
-          "adds_to_load": 0.147
+          "credit": 0.99,
+          "adds_to_load": 0.1485
         }
       }
     },
@@ -5952,8 +6226,8 @@
       "changed_files": 6,
       "additions": 219,
       "deletions": 18,
-      "review_load": 0.453,
-      "consequence": 0.89,
+      "review_load": 0.4494,
+      "consequence": 0.88,
       "consequence_from": "security surface",
       "route": "human-required",
       "route_decided_by": "consequence",
@@ -5971,7 +6245,7 @@
         "input_tokens": 5931,
         "output_tokens": 304
       },
-      "latency_ms": 96,
+      "latency_ms": 53,
       "questions": {
         "blast_radius": {
           "label": "blast radius",
@@ -6148,15 +6422,15 @@
           "inverted": true,
           "returned": {
             "type": "noul",
-            "noul": 0.37,
+            "noul": 0.41,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.63,
-          "adds_to_load": 0.0756
+          "credit": 0.59,
+          "adds_to_load": 0.0708
         },
         "review_focus": {
           "label": "review focus",
@@ -6168,15 +6442,15 @@
             "noul": 0,
             "choice": "correctness",
             "score": 0,
-            "confidence": 0.35,
+            "confidence": 0.36,
             "legend": null,
             "probabilities": {
               "compatibility": 0.01,
-              "correctness": 0.46,
+              "correctness": 0.47,
               "deployment": 0,
               "readability": 0,
-              "security": 0.23,
-              "tests": 0.3
+              "security": 0.24,
+              "tests": 0.28
             }
           },
           "credit": null,
@@ -6189,15 +6463,15 @@
           "inverted": false,
           "returned": {
             "type": "noul",
-            "noul": 0.19,
+            "noul": 0.22,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.19,
-          "adds_to_load": 0.0171
+          "credit": 0.22,
+          "adds_to_load": 0.0198
         },
         "security_surface": {
           "label": "security surface",
@@ -6206,15 +6480,15 @@
           "inverted": false,
           "returned": {
             "type": "noul",
-            "noul": 0.89,
+            "noul": 0.88,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.89,
-          "adds_to_load": 0.1335
+          "credit": 0.88,
+          "adds_to_load": 0.132
         }
       }
     },
@@ -6226,8 +6500,8 @@
       "changed_files": 3,
       "additions": 435,
       "deletions": 0,
-      "review_load": 0.4454,
-      "consequence": 0.86,
+      "review_load": 0.4464,
+      "consequence": 0.87,
       "consequence_from": "security surface",
       "route": "human-required",
       "route_decided_by": "consequence",
@@ -6245,7 +6519,7 @@
         "input_tokens": 5919,
         "output_tokens": 302
       },
-      "latency_ms": 109,
+      "latency_ms": 60,
       "questions": {
         "blast_radius": {
           "label": "blast radius",
@@ -6256,21 +6530,21 @@
             "type": "score",
             "noul": 0,
             "choice": "",
-            "score": 0.97,
-            "confidence": 0.96,
+            "score": 0.96,
+            "confidence": 0.94,
             "legend": {
               "0": "Confined to one file, or to documentation",
               "1": "Confined to one module or feature area",
               "2": "Reaches shared code paths that many callers depend on"
             },
             "probabilities": {
-              "0": 0.03,
-              "1": 0.97,
+              "0": 0.04,
+              "1": 0.96,
               "2": 0
             }
           },
-          "credit": 0.485,
-          "adds_to_load": 0.0728
+          "credit": 0.48,
+          "adds_to_load": 0.072
         },
         "breaking_change": {
           "label": "breaking change",
@@ -6321,7 +6595,7 @@
           "inverted": false,
           "returned": {
             "type": "noul",
-            "noul": 0.11,
+            "noul": 0.1,
             "choice": "",
             "score": 0,
             "confidence": 0,
@@ -6366,7 +6640,7 @@
             "noul": 0,
             "choice": "",
             "score": 1.97,
-            "confidence": 0.97,
+            "confidence": 0.96,
             "legend": {
               "0": "None: the same edit repeated, or a value changed",
               "1": "Local choices inside one function or file",
@@ -6374,8 +6648,8 @@
             },
             "probabilities": {
               "0": 0,
-              "1": 0.02,
-              "2": 0.98
+              "1": 0.03,
+              "2": 0.97
             }
           },
           "credit": 0.985,
@@ -6422,15 +6696,15 @@
           "inverted": true,
           "returned": {
             "type": "noul",
-            "noul": 0.29,
+            "noul": 0.28,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.71,
-          "adds_to_load": 0.0852
+          "credit": 0.72,
+          "adds_to_load": 0.0864
         },
         "review_focus": {
           "label": "review focus",
@@ -6446,10 +6720,10 @@
             "legend": null,
             "probabilities": {
               "compatibility": 0.01,
-              "correctness": 0.4,
+              "correctness": 0.41,
               "deployment": 0,
               "readability": 0.01,
-              "security": 0.12,
+              "security": 0.11,
               "tests": 0.46
             }
           },
@@ -6463,15 +6737,15 @@
           "inverted": false,
           "returned": {
             "type": "noul",
-            "noul": 0.08,
+            "noul": 0.07,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.08,
-          "adds_to_load": 0.0072
+          "credit": 0.07,
+          "adds_to_load": 0.0063
         },
         "security_surface": {
           "label": "security surface",
@@ -6480,15 +6754,15 @@
           "inverted": false,
           "returned": {
             "type": "noul",
-            "noul": 0.86,
+            "noul": 0.87,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.86,
-          "adds_to_load": 0.129
+          "credit": 0.87,
+          "adds_to_load": 0.1305
         }
       }
     },
@@ -6500,7 +6774,7 @@
       "changed_files": 7,
       "additions": 116,
       "deletions": 1,
-      "review_load": 0.4439,
+      "review_load": 0.4375,
       "consequence": 0.69,
       "consequence_from": "breaking change",
       "route": "human-required",
@@ -6519,7 +6793,7 @@
         "input_tokens": 4336,
         "output_tokens": 305
       },
-      "latency_ms": 198,
+      "latency_ms": 56,
       "questions": {
         "blast_radius": {
           "label": "blast radius",
@@ -6530,8 +6804,8 @@
             "type": "score",
             "noul": 0,
             "choice": "",
-            "score": 1.24,
-            "confidence": 0.64,
+            "score": 1.23,
+            "confidence": 0.66,
             "legend": {
               "0": "Confined to one file, or to documentation",
               "1": "Confined to one module or feature area",
@@ -6539,12 +6813,12 @@
             },
             "probabilities": {
               "0": 0,
-              "1": 0.76,
-              "2": 0.24
+              "1": 0.77,
+              "2": 0.23
             }
           },
-          "credit": 0.62,
-          "adds_to_load": 0.093
+          "credit": 0.615,
+          "adds_to_load": 0.0923
         },
         "breaking_change": {
           "label": "breaking change",
@@ -6639,8 +6913,8 @@
             "type": "score",
             "noul": 0,
             "choice": "",
-            "score": 1.46,
-            "confidence": 0.25,
+            "score": 1.43,
+            "confidence": 0.29,
             "legend": {
               "0": "None: the same edit repeated, or a value changed",
               "1": "Local choices inside one function or file",
@@ -6648,12 +6922,12 @@
             },
             "probabilities": {
               "0": 0.02,
-              "1": 0.5,
-              "2": 0.48
+              "1": 0.53,
+              "2": 0.45
             }
           },
-          "credit": 0.73,
-          "adds_to_load": 0.1022
+          "credit": 0.715,
+          "adds_to_load": 0.1001
         },
         "has_tests": {
           "label": "has tests",
@@ -6696,15 +6970,15 @@
           "inverted": true,
           "returned": {
             "type": "noul",
-            "noul": 0.39,
+            "noul": 0.4,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.61,
-          "adds_to_load": 0.0732
+          "credit": 0.6,
+          "adds_to_load": 0.072
         },
         "review_focus": {
           "label": "review focus",
@@ -6716,15 +6990,15 @@
             "noul": 0,
             "choice": "correctness",
             "score": 0,
-            "confidence": 0.69,
+            "confidence": 0.7,
             "legend": null,
             "probabilities": {
-              "compatibility": 0.03,
-              "correctness": 0.74,
+              "compatibility": 0.04,
+              "correctness": 0.75,
               "deployment": 0,
               "readability": 0,
               "security": 0.02,
-              "tests": 0.21
+              "tests": 0.19
             }
           },
           "credit": null,
@@ -6737,15 +7011,15 @@
           "inverted": false,
           "returned": {
             "type": "noul",
-            "noul": 0.11,
+            "noul": 0.1,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.11,
-          "adds_to_load": 0.0099
+          "credit": 0.1,
+          "adds_to_load": 0.009
         },
         "security_surface": {
           "label": "security surface",
@@ -6754,46 +7028,46 @@
           "inverted": false,
           "returned": {
             "type": "noul",
-            "noul": 0.55,
+            "noul": 0.54,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.55,
-          "adds_to_load": 0.0825
+          "credit": 0.54,
+          "adds_to_load": 0.081
         }
       }
     },
     {
-      "number": 2158,
-      "title": "Add Floo as a third-party MCP server example (registration file + FAQ)",
-      "url": "https://github.com/agentic-community/mcp-gateway-registry/pull/2158",
-      "author": "pdonohoe02",
+      "number": 2230,
+      "title": "fix(cli): keep allowed_groups and camelCase keys in agent-register",
+      "url": "https://github.com/agentic-community/mcp-gateway-registry/pull/2230",
+      "author": "Bungic",
       "changed_files": 2,
-      "additions": 43,
-      "deletions": 0,
-      "review_load": 0.4026,
-      "consequence": 0.91,
+      "additions": 110,
+      "deletions": 2,
+      "review_load": 0.4238,
+      "consequence": 0.71,
       "consequence_from": "security surface",
       "route": "human-required",
       "route_decided_by": "consequence",
       "downgrade": "evidence that security surface is covered, a test or a reviewer who owns it",
-      "tier": "low",
+      "tier": "medium",
       "size_floor": "trivial",
       "raised_by_size": false,
       "diff_coverage": 1,
       "drivers": [
         "security surface",
-        "mechanical",
-        "has tests"
+        "design decisions",
+        "blast radius"
       ],
       "usage": {
-        "input_tokens": 2829,
-        "output_tokens": 304
+        "input_tokens": 2716,
+        "output_tokens": 305
       },
-      "latency_ms": 185,
+      "latency_ms": 69,
       "questions": {
         "blast_radius": {
           "label": "blast radius",
@@ -6804,21 +7078,21 @@
             "type": "score",
             "noul": 0,
             "choice": "",
-            "score": 0.42,
-            "confidence": 0.37,
+            "score": 1.01,
+            "confidence": 0.94,
             "legend": {
               "0": "Confined to one file, or to documentation",
               "1": "Confined to one module or feature area",
               "2": "Reaches shared code paths that many callers depend on"
             },
             "probabilities": {
-              "0": 0.58,
-              "1": 0.42,
-              "2": 0
+              "0": 0.02,
+              "1": 0.96,
+              "2": 0.02
             }
           },
-          "credit": 0.21,
-          "adds_to_load": 0.0315
+          "credit": 0.505,
+          "adds_to_load": 0.0758
         },
         "breaking_change": {
           "label": "breaking change",
@@ -6827,15 +7101,15 @@
           "inverted": false,
           "returned": {
             "type": "noul",
-            "noul": 0.04,
+            "noul": 0.52,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.04,
-          "adds_to_load": 0.0044
+          "credit": 0.52,
+          "adds_to_load": 0.0572
         },
         "change_kind": {
           "label": "change kind",
@@ -6845,16 +7119,16 @@
           "returned": {
             "type": "choice",
             "noul": 0,
-            "choice": "config",
+            "choice": "bugfix",
             "score": 0,
-            "confidence": 0.39,
+            "confidence": 1,
             "legend": null,
             "probabilities": {
-              "bugfix": 0,
-              "config": 0.48,
+              "bugfix": 1,
+              "config": 0,
               "dependency": 0,
-              "docs": 0.12,
-              "feature": 0.4,
+              "docs": 0,
+              "feature": 0,
               "refactor": 0,
               "tests": 0
             }
@@ -6913,21 +7187,21 @@
             "type": "score",
             "noul": 0,
             "choice": "",
-            "score": 0.78,
-            "confidence": 0.49,
+            "score": 1.28,
+            "confidence": 0.53,
             "legend": {
               "0": "None: the same edit repeated, or a value changed",
               "1": "Local choices inside one function or file",
               "2": "New abstractions, interfaces, or control flow"
             },
             "probabilities": {
-              "0": 0.28,
-              "1": 0.66,
-              "2": 0.06
+              "0": 0.01,
+              "1": 0.69,
+              "2": 0.3
             }
           },
-          "credit": 0.39,
-          "adds_to_load": 0.0546
+          "credit": 0.64,
+          "adds_to_load": 0.0896
         },
         "has_tests": {
           "label": "has tests",
@@ -6936,15 +7210,15 @@
           "inverted": true,
           "returned": {
             "type": "noul",
-            "noul": 0.04,
+            "noul": 0.98,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.96,
-          "adds_to_load": 0.0768
+          "credit": 0.02,
+          "adds_to_load": 0.0016
         },
         "infra_surface": {
           "label": "infra surface",
@@ -6953,15 +7227,15 @@
           "inverted": false,
           "returned": {
             "type": "noul",
-            "noul": 0.08,
+            "noul": 0.02,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.08,
-          "adds_to_load": 0.0064
+          "credit": 0.02,
+          "adds_to_load": 0.0016
         },
         "mechanical": {
           "label": "mechanical",
@@ -6970,15 +7244,15 @@
           "inverted": true,
           "returned": {
             "type": "noul",
-            "noul": 0.29,
+            "noul": 0.38,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.71,
-          "adds_to_load": 0.0852
+          "credit": 0.62,
+          "adds_to_load": 0.0744
         },
         "review_focus": {
           "label": "review focus",
@@ -6990,15 +7264,15 @@
             "noul": 0,
             "choice": "correctness",
             "score": 0,
-            "confidence": 0.48,
+            "confidence": 0.57,
             "legend": null,
             "probabilities": {
-              "compatibility": 0.01,
-              "correctness": 0.57,
+              "compatibility": 0.02,
+              "correctness": 0.64,
               "deployment": 0,
-              "readability": 0.03,
-              "security": 0.34,
-              "tests": 0.05
+              "readability": 0,
+              "security": 0.02,
+              "tests": 0.32
             }
           },
           "credit": null,
@@ -7011,15 +7285,15 @@
           "inverted": false,
           "returned": {
             "type": "noul",
-            "noul": 0.08,
+            "noul": 0.19,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.08,
-          "adds_to_load": 0.0072
+          "credit": 0.19,
+          "adds_to_load": 0.0171
         },
         "security_surface": {
           "label": "security surface",
@@ -7028,15 +7302,15 @@
           "inverted": false,
           "returned": {
             "type": "noul",
-            "noul": 0.91,
+            "noul": 0.71,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.91,
-          "adds_to_load": 0.1365
+          "credit": 0.71,
+          "adds_to_load": 0.1065
         }
       }
     },
@@ -7048,8 +7322,8 @@
       "changed_files": 12,
       "additions": 1247,
       "deletions": 1224,
-      "review_load": 0.3998,
-      "consequence": 0.82,
+      "review_load": 0.4021,
+      "consequence": 0.84,
       "consequence_from": "blast radius",
       "route": "human-required",
       "route_decided_by": "consequence",
@@ -7066,7 +7340,7 @@
         "input_tokens": 9826,
         "output_tokens": 305
       },
-      "latency_ms": 169,
+      "latency_ms": 85,
       "questions": {
         "blast_radius": {
           "label": "blast radius",
@@ -7077,21 +7351,21 @@
             "type": "score",
             "noul": 0,
             "choice": "",
-            "score": 1.76,
-            "confidence": 0.64,
+            "score": 1.8,
+            "confidence": 0.68,
             "legend": {
               "0": "Confined to one file, or to documentation",
               "1": "Confined to one module or feature area",
               "2": "Reaches shared code paths that many callers depend on"
             },
             "probabilities": {
-              "0": 0.06,
-              "1": 0.12,
-              "2": 0.82
+              "0": 0.05,
+              "1": 0.11,
+              "2": 0.84
             }
           },
-          "credit": 0.88,
-          "adds_to_load": 0.132
+          "credit": 0.9,
+          "adds_to_load": 0.135
         },
         "breaking_change": {
           "label": "breaking change",
@@ -7142,7 +7416,7 @@
           "inverted": false,
           "returned": {
             "type": "noul",
-            "noul": 0.08,
+            "noul": 0.1,
             "choice": "",
             "score": 0,
             "confidence": 0,
@@ -7161,8 +7435,8 @@
             "type": "score",
             "noul": 0,
             "choice": "",
-            "score": 1.16,
-            "confidence": 0.76,
+            "score": 1.18,
+            "confidence": 0.73,
             "legend": {
               "0": "Empty, or says nothing about what changed",
               "1": "Names what changed",
@@ -7170,12 +7444,12 @@
             },
             "probabilities": {
               "0": 0,
-              "1": 0.84,
-              "2": 0.16
+              "1": 0.82,
+              "2": 0.18
             }
           },
-          "credit": 0.42,
-          "adds_to_load": 0.0336
+          "credit": 0.41,
+          "adds_to_load": 0.0328
         },
         "design_decisions": {
           "label": "design decisions",
@@ -7187,15 +7461,15 @@
             "noul": 0,
             "choice": "",
             "score": 0.02,
-            "confidence": 0.98,
+            "confidence": 0.97,
             "legend": {
               "0": "None: the same edit repeated, or a value changed",
               "1": "Local choices inside one function or file",
               "2": "New abstractions, interfaces, or control flow"
             },
             "probabilities": {
-              "0": 0.99,
-              "1": 0.01,
+              "0": 0.98,
+              "1": 0.02,
               "2": 0
             }
           },
@@ -7209,15 +7483,15 @@
           "inverted": true,
           "returned": {
             "type": "noul",
-            "noul": 0.02,
+            "noul": 0.03,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.98,
-          "adds_to_load": 0.0784
+          "credit": 0.97,
+          "adds_to_load": 0.0776
         },
         "infra_surface": {
           "label": "infra surface",
@@ -7243,15 +7517,15 @@
           "inverted": true,
           "returned": {
             "type": "noul",
-            "noul": 0.84,
+            "noul": 0.85,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.16,
-          "adds_to_load": 0.0192
+          "credit": 0.15,
+          "adds_to_load": 0.018
         },
         "review_focus": {
           "label": "review focus",
@@ -7263,15 +7537,15 @@
             "noul": 0,
             "choice": "compatibility",
             "score": 0,
-            "confidence": 0.69,
+            "confidence": 0.76,
             "legend": null,
             "probabilities": {
-              "compatibility": 0.74,
-              "correctness": 0.12,
+              "compatibility": 0.8,
+              "correctness": 0.11,
               "deployment": 0,
               "readability": 0,
-              "security": 0.06,
-              "tests": 0.08
+              "security": 0.04,
+              "tests": 0.05
             }
           },
           "credit": null,
@@ -7284,15 +7558,15 @@
           "inverted": false,
           "returned": {
             "type": "noul",
-            "noul": 0.42,
+            "noul": 0.41,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.42,
-          "adds_to_load": 0.0378
+          "credit": 0.41,
+          "adds_to_load": 0.0369
         },
         "security_surface": {
           "label": "security surface",
@@ -7301,15 +7575,289 @@
           "inverted": false,
           "returned": {
             "type": "noul",
-            "noul": 0.26,
+            "noul": 0.28,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.26,
-          "adds_to_load": 0.039
+          "credit": 0.28,
+          "adds_to_load": 0.042
+        }
+      }
+    },
+    {
+      "number": 2158,
+      "title": "Add Floo as a third-party MCP server example (registration file + FAQ)",
+      "url": "https://github.com/agentic-community/mcp-gateway-registry/pull/2158",
+      "author": "pdonohoe02",
+      "changed_files": 2,
+      "additions": 43,
+      "deletions": 0,
+      "review_load": 0.4015,
+      "consequence": 0.91,
+      "consequence_from": "security surface",
+      "route": "human-required",
+      "route_decided_by": "consequence",
+      "downgrade": "evidence that security surface is covered, a test or a reviewer who owns it",
+      "tier": "low",
+      "size_floor": "trivial",
+      "raised_by_size": false,
+      "diff_coverage": 1,
+      "drivers": [
+        "security surface",
+        "mechanical",
+        "has tests"
+      ],
+      "usage": {
+        "input_tokens": 2829,
+        "output_tokens": 304
+      },
+      "latency_ms": 44,
+      "questions": {
+        "blast_radius": {
+          "label": "blast radius",
+          "type": "score",
+          "weight": 0.15,
+          "inverted": false,
+          "returned": {
+            "type": "score",
+            "noul": 0,
+            "choice": "",
+            "score": 0.35,
+            "confidence": 0.49,
+            "legend": {
+              "0": "Confined to one file, or to documentation",
+              "1": "Confined to one module or feature area",
+              "2": "Reaches shared code paths that many callers depend on"
+            },
+            "probabilities": {
+              "0": 0.66,
+              "1": 0.34,
+              "2": 0
+            }
+          },
+          "credit": 0.175,
+          "adds_to_load": 0.0263
+        },
+        "breaking_change": {
+          "label": "breaking change",
+          "type": "noul",
+          "weight": 0.11,
+          "inverted": false,
+          "returned": {
+            "type": "noul",
+            "noul": 0.04,
+            "choice": "",
+            "score": 0,
+            "confidence": 0,
+            "legend": null,
+            "probabilities": null
+          },
+          "credit": 0.04,
+          "adds_to_load": 0.0044
+        },
+        "change_kind": {
+          "label": "change kind",
+          "type": "choice",
+          "weight": null,
+          "inverted": false,
+          "returned": {
+            "type": "choice",
+            "noul": 0,
+            "choice": "config",
+            "score": 0,
+            "confidence": 0.53,
+            "legend": null,
+            "probabilities": {
+              "bugfix": 0,
+              "config": 0.6,
+              "dependency": 0,
+              "docs": 0.12,
+              "feature": 0.28,
+              "refactor": 0,
+              "tests": 0
+            }
+          },
+          "credit": null,
+          "adds_to_load": null
+        },
+        "comment_awaits_author": {
+          "label": "comment awaits author",
+          "type": "noul",
+          "weight": null,
+          "inverted": false,
+          "returned": {
+            "type": "noul",
+            "noul": 0.12,
+            "choice": "",
+            "score": 0,
+            "confidence": 0,
+            "legend": null,
+            "probabilities": null
+          },
+          "credit": null,
+          "adds_to_load": null
+        },
+        "description_quality": {
+          "label": "description quality",
+          "type": "score",
+          "weight": 0.08,
+          "inverted": true,
+          "returned": {
+            "type": "score",
+            "noul": 0,
+            "choice": "",
+            "score": 2,
+            "confidence": 1,
+            "legend": {
+              "0": "Empty, or says nothing about what changed",
+              "1": "Names what changed",
+              "2": "Explains what changed, why, and how the author verified it"
+            },
+            "probabilities": {
+              "0": 0,
+              "1": 0,
+              "2": 1
+            }
+          },
+          "credit": 0,
+          "adds_to_load": 0
+        },
+        "design_decisions": {
+          "label": "design decisions",
+          "type": "score",
+          "weight": 0.14,
+          "inverted": false,
+          "returned": {
+            "type": "score",
+            "noul": 0,
+            "choice": "",
+            "score": 0.81,
+            "confidence": 0.47,
+            "legend": {
+              "0": "None: the same edit repeated, or a value changed",
+              "1": "Local choices inside one function or file",
+              "2": "New abstractions, interfaces, or control flow"
+            },
+            "probabilities": {
+              "0": 0.27,
+              "1": 0.65,
+              "2": 0.08
+            }
+          },
+          "credit": 0.405,
+          "adds_to_load": 0.0567
+        },
+        "has_tests": {
+          "label": "has tests",
+          "type": "noul",
+          "weight": 0.08,
+          "inverted": true,
+          "returned": {
+            "type": "noul",
+            "noul": 0.03,
+            "choice": "",
+            "score": 0,
+            "confidence": 0,
+            "legend": null,
+            "probabilities": null
+          },
+          "credit": 0.97,
+          "adds_to_load": 0.0776
+        },
+        "infra_surface": {
+          "label": "infra surface",
+          "type": "noul",
+          "weight": 0.08,
+          "inverted": false,
+          "returned": {
+            "type": "noul",
+            "noul": 0.08,
+            "choice": "",
+            "score": 0,
+            "confidence": 0,
+            "legend": null,
+            "probabilities": null
+          },
+          "credit": 0.08,
+          "adds_to_load": 0.0064
+        },
+        "mechanical": {
+          "label": "mechanical",
+          "type": "noul",
+          "weight": 0.12,
+          "inverted": true,
+          "returned": {
+            "type": "noul",
+            "noul": 0.28,
+            "choice": "",
+            "score": 0,
+            "confidence": 0,
+            "legend": null,
+            "probabilities": null
+          },
+          "credit": 0.72,
+          "adds_to_load": 0.0864
+        },
+        "review_focus": {
+          "label": "review focus",
+          "type": "choice",
+          "weight": null,
+          "inverted": false,
+          "returned": {
+            "type": "choice",
+            "noul": 0,
+            "choice": "correctness",
+            "score": 0,
+            "confidence": 0.5,
+            "legend": null,
+            "probabilities": {
+              "compatibility": 0.01,
+              "correctness": 0.58,
+              "deployment": 0,
+              "readability": 0.02,
+              "security": 0.34,
+              "tests": 0.05
+            }
+          },
+          "credit": null,
+          "adds_to_load": null
+        },
+        "scope_creep": {
+          "label": "scope creep",
+          "type": "noul",
+          "weight": 0.09,
+          "inverted": false,
+          "returned": {
+            "type": "noul",
+            "noul": 0.08,
+            "choice": "",
+            "score": 0,
+            "confidence": 0,
+            "legend": null,
+            "probabilities": null
+          },
+          "credit": 0.08,
+          "adds_to_load": 0.0072
+        },
+        "security_surface": {
+          "label": "security surface",
+          "type": "noul",
+          "weight": 0.15,
+          "inverted": false,
+          "returned": {
+            "type": "noul",
+            "noul": 0.91,
+            "choice": "",
+            "score": 0,
+            "confidence": 0,
+            "legend": null,
+            "probabilities": null
+          },
+          "credit": 0.91,
+          "adds_to_load": 0.1365
         }
       }
     },
@@ -7321,8 +7869,8 @@
       "changed_files": 1,
       "additions": 1,
       "deletions": 1,
-      "review_load": 0.3393,
-      "consequence": 0.82,
+      "review_load": 0.3437,
+      "consequence": 0.85,
       "consequence_from": "security surface",
       "route": "human-required",
       "route_decided_by": "consequence",
@@ -7339,7 +7887,7 @@
         "input_tokens": 1498,
         "output_tokens": 305
       },
-      "latency_ms": 115,
+      "latency_ms": 44,
       "questions": {
         "blast_radius": {
           "label": "blast radius",
@@ -7350,21 +7898,21 @@
             "type": "score",
             "noul": 0,
             "choice": "",
-            "score": 0.14,
-            "confidence": 0.78,
+            "score": 0.17,
+            "confidence": 0.73,
             "legend": {
               "0": "Confined to one file, or to documentation",
               "1": "Confined to one module or feature area",
               "2": "Reaches shared code paths that many callers depend on"
             },
             "probabilities": {
-              "0": 0.86,
-              "1": 0.13,
+              "0": 0.83,
+              "1": 0.16,
               "2": 0.01
             }
           },
-          "credit": 0.07,
-          "adds_to_load": 0.0105
+          "credit": 0.085,
+          "adds_to_load": 0.0128
         },
         "breaking_change": {
           "label": "breaking change",
@@ -7415,7 +7963,7 @@
           "inverted": false,
           "returned": {
             "type": "noul",
-            "noul": 0.12,
+            "noul": 0.1,
             "choice": "",
             "score": 0,
             "confidence": 0,
@@ -7459,21 +8007,21 @@
             "type": "score",
             "noul": 0,
             "choice": "",
-            "score": 0.65,
-            "confidence": 0.48,
+            "score": 0.69,
+            "confidence": 0.53,
             "legend": {
               "0": "None: the same edit repeated, or a value changed",
               "1": "Local choices inside one function or file",
               "2": "New abstractions, interfaces, or control flow"
             },
             "probabilities": {
-              "0": 0.35,
-              "1": 0.65,
+              "0": 0.31,
+              "1": 0.69,
               "2": 0
             }
           },
-          "credit": 0.325,
-          "adds_to_load": 0.0455
+          "credit": 0.345,
+          "adds_to_load": 0.0483
         },
         "has_tests": {
           "label": "has tests",
@@ -7499,15 +8047,15 @@
           "inverted": false,
           "returned": {
             "type": "noul",
-            "noul": 0.02,
+            "noul": 0.03,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.02,
-          "adds_to_load": 0.0016
+          "credit": 0.03,
+          "adds_to_load": 0.0024
         },
         "mechanical": {
           "label": "mechanical",
@@ -7516,15 +8064,15 @@
           "inverted": true,
           "returned": {
             "type": "noul",
-            "noul": 0.61,
+            "noul": 0.66,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.39,
-          "adds_to_load": 0.0468
+          "credit": 0.34,
+          "adds_to_load": 0.0408
         },
         "review_focus": {
           "label": "review focus",
@@ -7536,15 +8084,15 @@
             "noul": 0,
             "choice": "correctness",
             "score": 0,
-            "confidence": 0.92,
+            "confidence": 0.89,
             "legend": null,
             "probabilities": {
               "compatibility": 0.01,
-              "correctness": 0.93,
+              "correctness": 0.91,
               "deployment": 0,
               "readability": 0,
-              "security": 0.01,
-              "tests": 0.05
+              "security": 0.02,
+              "tests": 0.06
             }
           },
           "credit": null,
@@ -7574,15 +8122,15 @@
           "inverted": false,
           "returned": {
             "type": "noul",
-            "noul": 0.82,
+            "noul": 0.85,
             "choice": "",
             "score": 0,
             "confidence": 0,
             "legend": null,
             "probabilities": null
           },
-          "credit": 0.82,
-          "adds_to_load": 0.123
+          "credit": 0.85,
+          "adds_to_load": 0.1275
         }
       }
     }
